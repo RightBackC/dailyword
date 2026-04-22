@@ -1,0 +1,25 @@
+.hp-row-clip {
+  overflow: hidden;
+}
+
+.hp-row-track {
+  width: calc(100% + 72px);
+  transition: transform 0.22s ease-out;
+  will-change: transform;
+}
+
+.hp-row-main {
+  cursor: pointer;
+}
+
+.hp-row-main:active {
+  background: #f9f9f9;
+}
+
+.hp-del {
+  cursor: pointer;
+}
+
+.hp-del:active {
+  opacity: 0.9;
+}

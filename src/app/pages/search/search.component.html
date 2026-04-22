@@ -1,0 +1,85 @@
+<!-- src/app/pages/search/search.component.html -->
+<div class="min-h-screen pb-8 bg-slate-50">
+  <div class="max-w-3xl mx-auto">
+    <!-- 顶部栏：左侧退出图标 + 搜索框 -->
+    <div class="flex items-center gap-2 px-4 py-2 bg-white shadow-sm sticky top-0 z-40">
+      <!-- 退出图标（返回按钮） -->
+      <button (click)="goBack()" class="p-2 rounded-full hover:bg-slate-100 flex-shrink-0">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+        </svg>
+      </button>
+
+      <!-- 搜索框：占满剩余宽度 -->
+      <div class="flex-1">
+        <input
+          type="text"
+          [(ngModel)]="searchText"
+          (ngModelChange)="onSearchChange()"
+          placeholder="搜索单词或释义..."
+          class="w-full px-4 py-2 border border-slate-200 rounded-full bg-slate-50 focus:bg-white focus:outline-none focus:border-blue-400 text-base"
+          autofocus
+        />
+      </div>
+    </div>
+
+    <!-- 搜索结果统计（可选） -->
+    <div class="px-4 py-2 text-sm text-slate-500 bg-slate-50 border-b border-slate-200">
+      {{ listName ? (listName + ' · ') : '' }}共 {{ filteredItems.length }} 个单词
+      <span *ngIf="searchText.trim()" class="text-blue-500"> (搜索: "{{ searchText }}")</span>
+    </div>
+
+    <!-- 单词列表：与 study 页样式一致，无滑动交互 -->
+    <div class="mt-1">
+    <div *ngFor="let item of filteredItems" class="bg-white rounded shadow-sm overflow-hidden mb-1">
+      <!-- 列表项主体：直接展示，无滑动层 -->
+      <div class="relative bg-white select-none">
+        <div class="grid grid-cols-2 min-h-[2.5rem] border-b border-slate-200 p-1">
+          
+          <!-- 左半列：序号 + 英文及音标 -->
+          <div class="flex items-stretch cursor-pointer" (click)="onWordClick(item.item)">
+            <div class="flex items-center justify-center flex-shrink-0" style="width: 36px;"
+                 [ngClass]="getProficiencyClasses(item.item.proficient)" 
+                 [title]="'熟练度: ' + (item.item.proficient || 0)">
+              <span class="text-sm font-medium select-none text-slate-700">{{ item.originalIndex + 1 }}</span>
+            </div>
+            <div class="min-w-0 flex-1 flex flex-col items-center justify-center rounded-sm px-2 ml-2">
+              <div class="text-lg font-normal break-words min-h-[1.75rem] flex items-center">
+                <span class="break-words">{{ item.item.word }}</span>
+              </div>
+              <div class="text-sm text-slate-400 break-words min-h-[1.75rem] flex items-center">
+                {{ item.item.phonetic?? '' }}
+              </div>
+            </div>
+          </div>
+
+          <!-- 右半列：释义 -->
+          <div class="p-2 border-slate-100 cursor-pointer flex items-stretch">
+            <div class="w-full flex items-start rounded-sm px-2 py-1">
+              <div class="text-base text-gray-500 font-normal break-words w-full leading-relaxed min-h-[3.5rem] flex items-center">
+                <span class="whitespace-pre-line">{{ item.item.meaning?? '' }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 无结果提示 -->
+  <div *ngIf="filteredItems.length === 0 && searchText.trim()" class="text-center text-slate-400 py-16">
+    <p class="text-base">未找到匹配的单词</p>
+    <p class="text-sm mt-2">试试输入单词或释义中的关键词</p>
+  </div>
+
+  <!-- 加载/空状态 -->
+  <div *ngIf="allWords.length === 0" class="text-center text-slate-400 py-10">
+    <p>暂无单词数据</p>
+  </div>
+
+  <!-- Toast 提示 -->
+  <div *ngIf="toastMsg" class="fixed inset-x-8 bottom-36 z-50">
+    <div class="bg-black/80 text-white text-center rounded p-2 text-sm">{{ toastMsg }}</div>
+  </div>
+  </div>
+</div>

@@ -1,0 +1,296 @@
+<!-- wordbook.component.html -->
+<div class="min-h-screen pb-28 bg-slate-50">
+  <div class="max-w-3xl mx-auto">
+    <div *ngIf="optionsOpen" class="fixed inset-0 bg-black bg-opacity-30 z-40 transition-opacity" (click)="optionsOpen = false"></div>
+
+    <div class="flex items-center justify-between px-4 py-1 sticky top-0 z-40 bg-white shadow-sm">
+    <button (click)="onSearchClick()" aria-label="搜索" class="p-2 rounded hover:bg-slate-100">
+      <img src="assets/icons/search.svg" alt="search" class="w-6 h-6" />
+    </button>
+
+    <div class="flex items-center">
+      <div class="inline-flex items-center bg-slate-200 rounded-lg flex-nowrap">
+        <button (click)="setActiveTab('new')" [class]="activeTab === 'new' ? 'px-1 py-0.5 text-sm bg-white shadow font-medium rounded-md' : 'px-1 py-1 text-sm text-slate-600 rounded-md'">生词本</button>
+        <button (click)="setActiveTab('familiar')" [class]="activeTab === 'familiar' ? 'px-1 py-0.5 text-sm bg-white shadow font-medium rounded-md' : 'px-1 py-1 text-sm text-slate-600 rounded-md'">熟词本</button>
+        <button (click)="setActiveTab('wrong')" [class]="activeTab === 'wrong' ? 'px-1 py-0.5 text-sm bg-white shadow font-medium rounded-md' : 'px-1 py-1 text-sm text-slate-600 rounded-md'">错词本</button>
+      </div>
+    </div>
+
+    <div class="flex items-center">
+      <button (click)="togglePlay()" class="p-2 rounded">
+        <img *ngIf="!playing" src="assets/icons/play.svg" class="w-5 h-5" />
+        <img *ngIf="playing" src="assets/icons/stop.svg" class="w-5 h-5" />
+      </button>
+
+      <div class="relative">
+        <button (click)="toggleOptions($event)" [attr.aria-expanded]="optionsOpen" class="p-2 rounded">
+          <img src="assets/icons/option.svg" class="w-5 h-5 ml-1" />
+        </button>
+        <div *ngIf="optionsOpen" class="absolute right-2 mt-2 w-24 transform-gpu transition-all duration-150 ease-out z-50" role="menu" (pointerdown)="$event.stopPropagation()">
+          <div class="absolute -top-1 right-5 w-3 h-3 transform rotate-45 bg-neutral-600"></div>
+          <div class="bg-neutral-600 text-white rounded-lg shadow-lg overflow-hidden">
+            <ul class="text-center text-sm">
+              <li class="px-3 py-3 text-center border-b border-neutral-500 cursor-pointer" (click)="openexport()">导出</li>
+              <li class="px-3 py-3 text-center border-b border-neutral-500 cursor-pointer" (click)="openfilter()">筛选</li>
+              <li class="px-3 py-3 text-center border-b border-neutral-500 cursor-pointer" (click)="opensetting()">设置</li>
+              <li class="px-3 py-3 text-center border-b border-neutral-500 cursor-pointer" (click)="openpractice()">练一练</li>
+              <li class="relative px-3 py-3 text-center cursor-pointer select-none" (click)="toggleDropdown($event)">
+                <div>显示模式</div>
+                <ul *ngIf="dropdownOpen" class="mt-2 bg-neutral-700 rounded-md overflow-hidden text-sm" (click)="$event.stopPropagation()">
+                  <li class="py-2 hover:bg-neutral-600" (click)="setMode('bilingual')">双语</li>
+                  <li class="py-2 hover:bg-neutral-600" (click)="setMode('en2zh')">英译汉</li>
+                  <li class="py-2 hover:bg-neutral-600" (click)="setMode('zh2en')">汉译英</li>
+                  <li class="py-2 hover:bg-neutral-600" (click)="setMode('dictation')">听写</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="mx-auto">
+    <div *ngIf="activeTab === 'new'">
+      <div *ngIf="words.length === 0" class="min-h-[55vh] flex items-center justify-center px-6">
+        <div class="text-center text-slate-400 leading-7 whitespace-pre-line">
+          生词本没有单词，请确保已增加生词并且在筛选范围内；
+          增加生词：背单词界面，向右滑单词行，点击星按钮；
+          筛选生词：点击右上角下拉菜单，选择“筛选”
+        </div>
+      </div>
+
+      <div *ngFor="let item of words; index as i" class="bg-white rounded shadow-sm overflow-hidden mb-1 relative">
+        <!-- 左滑动作区（右侧按钮，左滑露出） -->
+        <div *ngIf="item.swipedLeft || (item.translateX && item.translateX < 0)"
+             class="absolute right-0 top-0 bottom-0 flex items-center z-10"
+             [style.width.px]="120" style="display:flex;align-items:center;background:transparent;">
+          <!-- 左侧按钮区域与主体之间加竖线分隔（border-l） -->
+          <button
+            class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-slate-300" 
+            (click)="openEdit(item,i)">
+            <img src="assets/icons/edit.svg" class="w-6 h-6" alt="edit" />
+          </button>
+
+          <button
+            class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-red-500 text-white"
+            (click)="deleteWordbookItem(item, i)">
+            删除
+          </button>
+          
+        </div>
+
+        <!-- 主体：使用Pointer Events -->
+        <div
+          class="grid grid-cols-2 min-h-[2.5rem] border-b border-slate-200 p-1 select-none"
+          style="touch-action: pan-y; user-select:none;"
+          [style.transform]="'translateX(' + Math.max(Math.min(item.translateX || 0,0),-120) + 'px)'"
+          [style.transition]="item.swipedLeft ? 'transform 0.18s ease-out' : 'transform 0.08s ease-out'"
+          (pointerdown)="onPointerDown($event, item, i)"
+          (pointermove)="onPointerMove($event, item, i)"
+          (pointerup)="onPointerUp($event, item, i)"
+          (pointercancel)="onPointerUp($event, item, i)"
+          (pointerleave)="onPointerUp($event, item, i)"
+        >
+          <div class="flex items-stretch cursor-pointer" (click)="!item.swiping && onLeftClick(item)">
+            <div class="flex items-center justify-center flex-shrink-0" style="width:36px;">
+              <span class="text-sm font-medium select-none">{{ i + 1 }}</span>
+            </div>
+
+            <div class="min-w-0 flex-1 flex flex-col items-center justify-center rounded-sm px-2 ml-2" [class.bg-slate-50]="mode === 'zh2en' && !item.showLeft">
+              <div class="text-lg font-normal break-words min-h-[1.75rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <span *ngIf="mode === 'zh2en' && !item.showLeft" class="invisible">占位符</span>
+                <span class="break-words" [class.text-base]="settings.fontSize <= -1" [class.text-lg]="settings.fontSize === 0" [class.text-xl]="settings.fontSize === 1" [class.text-2xl]="settings.fontSize === 2" [class.text-[22px]]="settings.fontSize === 3" [class.text-[24px]]="settings.fontSize >= 4">{{ item.showLeft || mode !== 'zh2en' ? item.word : '' }}</span>
+              </div>
+              <div class="text-sm text-slate-400 break-words min-h-[1.75rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <span *ngIf="mode === 'zh2en' && !item.showLeft" class="invisible">占位符</span>
+                <span *ngIf="!(mode === 'zh2en' && !item.showLeft)">{{ item.phonetic }}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-2 border-slate-100 cursor-pointer flex items-stretch" (click)="!item.swiping && onRightClick(item,i)">
+            <div class="w-full flex items-start rounded-sm px-2 py-1" [class.bg-slate-50]="!item.showRight && (mode === 'en2zh' || mode === 'zh2en')">
+              <div class="text-base text-gray-500 font-normal break-words w-full leading-relaxed min-h-[3.5rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <ng-container>
+                  <span *ngIf="item.showRight" class="whitespace-pre-line">{{ item.meaning }}</span>
+                  <span *ngIf="!item.showRight && mode === 'en2zh'"></span>
+                  <span *ngIf="!item.showRight && mode === 'zh2en'"></span>
+                  <span *ngIf="!item.showRight && mode === 'bilingual'" class="whitespace-pre-line">{{ item.meaning }}</span>
+                </ng-container>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div *ngIf="activeTab === 'familiar'">
+      <div *ngIf="familiarWords.length === 0" class="min-h-[55vh] flex items-center justify-center px-6">
+        <div class="text-center text-slate-400 leading-7 whitespace-pre-line">
+          熟词本没有单词，请确保已增加熟词并且在筛选范围内；
+          增加熟词：背词界面，向左滑单词行，点击×按钮；
+          筛选熟词：点击右上角下拉菜单，选择“筛选”
+        </div>
+      </div>
+
+      <div *ngFor="let item of familiarWords; index as i" class="bg-white rounded shadow-sm overflow-hidden mb-1 relative">
+        <!-- 左滑动作区（右侧按钮，左滑露出） -->
+        <div *ngIf="item.swipedLeft || (item.translateX && item.translateX < 0)"
+             class="absolute right-0 top-0 bottom-0 flex items-center z-10"
+             [style.width.px]="120" style="display:flex;align-items:center;background:transparent;">
+          <!-- 左侧按钮区域与主体之间加竖线分隔（border-l） -->
+          <button
+            class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-slate-300" 
+            (click)="openEdit(item,i)">
+            <img src="assets/icons/edit.svg" class="w-6 h-6" alt="edit" />
+          </button>
+
+          <button
+            class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-red-500 text-white"
+            (click)="deleteWordbookItem(item, i)">
+            删除
+          </button>
+          
+        </div>
+
+        <!-- 主体内容（与生词本相同） -->
+        <div
+          class="grid grid-cols-2 min-h-[2.5rem] border-b border-slate-200 p-1 select-none"
+          style="touch-action: pan-y; user-select:none;"
+          [style.transform]="'translateX(' + Math.max(Math.min(item.translateX || 0,0),-120) + 'px)'"
+          [style.transition]="item.swipedLeft ? 'transform 0.18s ease-out' : 'transform 0.08s ease-out'"
+          (pointerdown)="onPointerDown($event, item, i)"
+          (pointermove)="onPointerMove($event, item, i)"
+          (pointerup)="onPointerUp($event, item, i)"
+          (pointercancel)="onPointerUp($event, item, i)"
+          (pointerleave)="onPointerUp($event, item, i)"
+        >
+          <div class="flex items-stretch cursor-pointer" (click)="!item.swiping && onLeftClick(item)">
+            <div class="flex items-center justify-center flex-shrink-0" style="width:36px;">
+              <span class="text-sm font-medium select-none">{{ i + 1 }}</span>
+            </div>
+
+            <div class="min-w-0 flex-1 flex flex-col items-center justify-center rounded-sm px-2 ml-2" [class.bg-slate-50]="mode === 'zh2en' && !item.showLeft">
+              <div class="text-lg font-normal break-words min-h-[1.75rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <span *ngIf="mode === 'zh2en' && !item.showLeft" class="invisible">占位符</span>
+                <span class="break-words" [class.text-base]="settings.fontSize <= -1" [class.text-lg]="settings.fontSize === 0" [class.text-xl]="settings.fontSize === 1" [class.text-2xl]="settings.fontSize === 2" [class.text-[22px]]="settings.fontSize === 3" [class.text-[24px]]="settings.fontSize >= 4">{{ item.showLeft || mode !== 'zh2en' ? item.word : '' }}</span>
+              </div>
+              <div class="text-sm text-slate-400 break-words min-h-[1.75rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <span *ngIf="mode === 'zh2en' && !item.showLeft" class="invisible">占位符</span>
+                <span *ngIf="!(mode === 'zh2en' && !item.showLeft)">{{ item.phonetic }}</span>
+              </div>
+            </div>
+          </div>
+ 
+          <div class="p-2 border-slate-100 cursor-pointer flex items-stretch" (click)="!item.swiping && onRightClick(item,i)">
+            <div class="w-full flex items-start rounded-sm px-2 py-1" [class.bg-slate-50]="!item.showRight && (mode === 'en2zh' || mode === 'zh2en')">
+              <div class="text-base text-gray-500 font-normal break-words w-full leading-relaxed min-h-[3.5rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <ng-container>
+                  <span *ngIf="item.showRight" class="whitespace-pre-line">{{ item.meaning }}</span>
+                  <span *ngIf="!item.showRight && mode === 'en2zh'"></span>
+                  <span *ngIf="!item.showRight && mode === 'zh2en'"></span>
+                  <span *ngIf="!item.showRight && mode === 'bilingual'" class="whitespace-pre-line">{{ item.meaning }}</span>
+                </ng-container>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="activeTab === 'wrong'">
+      <div *ngIf="wrongWords.length === 0" class="min-h-[55vh] flex items-center justify-center px-6">
+        <div class="text-center text-slate-400 leading-7 whitespace-pre-line">
+          错词本没有单词，请确保已增加错词并且在筛选范围内；
+          增加错词：在练一练时，选错的单词会自动加入错词本；
+          筛选错词：点击右上角下拉菜单，选择筛选
+        </div>
+      </div>
+
+      <div *ngFor="let item of wrongWords; index as i" class="bg-white rounded shadow-sm overflow-hidden mb-1 relative">
+        <div *ngIf="item.swipedLeft || (item.translateX && item.translateX < 0)"
+             class="absolute right-0 top-0 bottom-0 flex items-center z-10"
+             [style.width.px]="120" style="display:flex;align-items:center;background:transparent;">
+          <button
+            class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-slate-300"
+            (click)="openEdit(item,i)">
+            <img src="assets/icons/edit.svg" class="w-6 h-6" alt="edit" />
+          </button>
+
+          <button
+            class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-red-500 text-white"
+            (click)="deleteWordbookItem(item, i)">
+            删除
+          </button>
+        </div>
+
+        <div
+          class="grid grid-cols-2 min-h-[2.5rem] border-b border-slate-200 p-1 select-none"
+          style="touch-action: pan-y; user-select:none;"
+          [style.transform]="'translateX(' + Math.max(Math.min(item.translateX || 0,0),-120) + 'px)'"
+          [style.transition]="item.swipedLeft ? 'transform 0.18s ease-out' : 'transform 0.08s ease-out'"
+          (pointerdown)="onPointerDown($event, item, i)"
+          (pointermove)="onPointerMove($event, item, i)"
+          (pointerup)="onPointerUp($event, item, i)"
+          (pointercancel)="onPointerUp($event, item, i)"
+          (pointerleave)="onPointerUp($event, item, i)"
+        >
+          <div class="flex items-stretch cursor-pointer" (click)="!item.swiping && onLeftClick(item)">
+            <div class="flex items-center justify-center flex-shrink-0" style="width:36px;">
+              <span class="text-sm font-medium select-none">{{ i + 1 }}</span>
+            </div>
+
+            <div class="min-w-0 flex-1 flex flex-col items-center justify-center rounded-sm px-2 ml-2" [class.bg-slate-50]="mode === 'zh2en' && !item.showLeft">
+              <div class="text-lg font-normal break-words min-h-[1.75rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <span *ngIf="mode === 'zh2en' && !item.showLeft" class="invisible">占位符</span>
+                <span class="break-words" [class.text-base]="settings.fontSize <= -1" [class.text-lg]="settings.fontSize === 0" [class.text-xl]="settings.fontSize === 1" [class.text-2xl]="settings.fontSize === 2" [class.text-[22px]]="settings.fontSize === 3" [class.text-[24px]]="settings.fontSize >= 4">{{ item.showLeft || mode !== 'zh2en' ? item.word : '' }}</span>
+              </div>
+              <div class="text-sm text-slate-400 break-words min-h-[1.75rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <span *ngIf="mode === 'zh2en' && !item.showLeft" class="invisible">占位符</span>
+                <span *ngIf="!(mode === 'zh2en' && !item.showLeft)">{{ item.phonetic }}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-2 border-slate-100 cursor-pointer flex items-stretch" (click)="!item.swiping && onRightClick(item,i)">
+            <div class="w-full flex items-start rounded-sm px-2 py-1" [class.bg-slate-50]="!item.showRight && (mode === 'en2zh' || mode === 'zh2en')">
+              <div class="text-base text-gray-500 font-normal break-words w-full leading-relaxed min-h-[3.5rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <ng-container>
+                  <span *ngIf="item.showRight" class="whitespace-pre-line">{{ item.meaning }}</span>
+                  <span *ngIf="!item.showRight && mode === 'en2zh'"></span>
+                  <span *ngIf="!item.showRight && mode === 'zh2en'"></span>
+                  <span *ngIf="!item.showRight && mode === 'bilingual'" class="whitespace-pre-line">{{ item.meaning }}</span>
+                </ng-container>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <button (click)="onAddClick()" aria-label="添加单词" class="fixed right-6 bottom-24 z-50 w-16 h-16 rounded-full bg-white shadow-lg flex items-center justify-center" style="touch-action: manipulation;">
+    <img src="assets/icons/plus.svg" alt="add" class="w-8 h-8" />
+  </button>
+
+  <div *ngIf="toastMsg" class="fixed inset-x-8 bottom-36 z-50">
+    <div class="bg-black/80 text-white text-center rounded p-2 text-sm">{{ toastMsg }}</div>
+  </div>
+
+  <!-- 单词编辑弹窗 -->
+  <div *ngIf="editingItem"
+      class="fixed inset-0 bg-black bg-opacity-40 flex items-center justify-center z-50">
+    <div class="bg-white rounded-lg p-4 w-80">
+      <div class="text-lg font-semibold mb-2">{{ editingItem.word }}</div>
+      <input class="w-full border rounded p-2 mb-4" [(ngModel)]="editingMeaning" />
+      <div class="flex flex-col gap-2">
+        <button class="bg-gray-200 rounded p-2" (click)="restoreMeaning()">原释义</button>
+        <button class="bg-blue-500 text-white rounded p-2" (click)="confirmEdit()">确定</button>
+        <button class="bg-gray-300 rounded p-2" (click)="cancelEdit()">取消</button>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>

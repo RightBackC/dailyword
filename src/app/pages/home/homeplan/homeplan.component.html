@@ -1,0 +1,53 @@
+<div class="hp-root min-h-screen bg-white text-[#222] pb-8">
+  <div class="max-w-3xl mx-auto">
+    <header class="hp-header flex h-14 items-center justify-between border-b border-[#e5e5e5] px-4 sticky top-0 z-20 bg-white">
+      <button type="button" class="flex h-10 w-10 items-center justify-center" (click)="goBack()" aria-label="返回">
+        <img src="assets/icons/back.svg" alt="" class="h-5 w-5" />
+      </button>
+      <h1 class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-[17px] font-semibold">计划</h1>
+      <button
+        type="button"
+        class="flex h-10 w-10 items-center justify-center text-[#007aff] text-2xl font-light leading-none"
+        (click)="addPlan()"
+        aria-label="新建计划">
+        +
+      </button>
+    </header>
+
+    <div *ngIf="plans.length === 0" class="px-6 py-16 text-center text-[15px] text-[#9a9a9a]">
+      暂无计划，点击右上角 + 创建
+    </div>
+
+    <ul class="hp-list m-0 list-none p-0" *ngIf="plans.length > 0">
+      <li *ngFor="let p of plans" class="hp-row-clip border-b border-[#ededed]">
+        <div
+          class="hp-row-track flex"
+          [style.transform]="rowTransform(p)"
+          (touchstart)="onTouchStart($event)"
+          (touchend)="onTouchEnd($event, p)">
+          <button type="button" class="hp-row-main flex min-w-full flex-1 flex-col items-stretch px-5 py-3 text-left bg-white border-0" (click)="openPlan(p)">
+            <div class="flex items-start justify-between gap-2">
+              <span class="text-[17px] font-semibold text-[#333]">{{ p.name }}</span>
+              <span *ngIf="isCurrent(p)" class="shrink-0 text-[20px] font-semibold text-[#007aff] leading-none pt-0.5">✓</span>
+            </div>
+            <div class="mt-2 h-[3px] w-full rounded-full bg-[#e8e8e8] overflow-hidden">
+              <div
+                class="h-full rounded-full bg-[#007aff] transition-[width] duration-200"
+                [style.width.%]="progressPercent(p)"></div>
+            </div>
+          </button>
+          <button
+            type="button"
+            class="hp-del flex w-[72px] shrink-0 items-center justify-center border-0 bg-[#ff3b30] text-[15px] text-white"
+            (click)="deletePlan(p, $event)">
+            删除
+          </button>
+        </div>
+      </li>
+    </ul>
+
+    <p class="mx-6 mt-6 text-center text-[12px] leading-relaxed text-[#b0b0b0]">
+      向左滑计划，可删除计划（仅保留一年内活跃的计划）
+    </p>
+  </div>
+</div>

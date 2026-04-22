@@ -1,0 +1,203 @@
+<div class="min-h-screen bg-slate-50 text-[#222]">
+  <div class="max-w-3xl mx-auto min-h-screen bg-[#f2f2f2]">
+    <header class="h-14 bg-white flex items-center justify-between px-4 border-b border-[#e5e5e5]">
+      <div class="flex items-center cursor-pointer text-slate-600" (click)="goBack()">
+        <img src="/assets/icons/back.svg" alt="退出" class="w-5 h-5"/>
+      </div>
+      <h1 class="text-lg font-semibold tracking-tight">PDF导出设置</h1>
+      <button class="text-lg text-[#2b95e8] px-1" (click)="generatePDF()">生成</button>
+    </header>
+
+    <section class="bg-[#f2f2f2]">
+      <div class="px-5 h-14 flex items-center text-base text-[#666] border-b border-[#e5e5e5]">全局设置</div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">日期规划</span>
+        <div class="h-12 rounded-2xl bg-[#f1f1f1] border border-[#e6e6e6] p-1 inline-flex items-center shadow-sm">
+          <button class="w-20 h-10 rounded-xl text-base" [class.bg-white]="datePlanningMode === 'none'" [class.shadow]="datePlanningMode === 'none'" (click)="datePlanningMode = 'none'">没有</button>
+          <button class="w-20 h-10 rounded-xl text-base border-x border-[#dcdcdc]" [class.bg-white]="datePlanningMode === 'daymonth'" [class.shadow]="datePlanningMode === 'daymonth'" (click)="datePlanningMode = 'daymonth'">日月</button>
+          <button class="w-20 h-10 rounded-xl text-base" [class.bg-white]="datePlanningMode === 'specific'" [class.shadow]="datePlanningMode === 'specific'" (click)="datePlanningMode = 'specific'">具体</button>
+        </div>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">开始日期</span>
+        <input type="date" [(ngModel)]="startDate" class="h-10 px-3 rounded-lg border border-[#dcdcdc] bg-white text-sm text-[#666]" />
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">表格内容</span>
+        <div class="h-12 rounded-2xl bg-[#f1f1f1] border border-[#e6e6e6] p-1 inline-flex items-center shadow-sm">
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="tableContentMode === 'plan'" [class.shadow]="tableContentMode === 'plan'" (click)="tableContentMode = 'plan'">计划表</button>
+          <button class="w-24 h-10 rounded-xl text-base border-x border-[#dcdcdc]" [class.bg-white]="tableContentMode === 'word'" [class.shadow]="tableContentMode === 'word'" (click)="tableContentMode = 'word'">单词表</button>
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="tableContentMode === 'all'" [class.shadow]="tableContentMode === 'all'" (click)="tableContentMode = 'all'">全部</button>
+        </div>
+      </div>
+
+      <div class="px-5 h-14 flex items-center text-base text-[#666] border-b border-[#e5e5e5]">计划表内容</div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">天数</span>
+        <div class="h-12 rounded-2xl bg-[#f1f1f1] border border-[#e6e6e6] p-1 inline-flex items-center shadow-sm">
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="planDayOption === 'none'" [class.shadow]="planDayOption === 'none'" (click)="planDayOption = 'none'">没有</button>
+          <button class="w-24 h-10 rounded-xl text-base border-x border-[#dcdcdc]" [class.bg-white]="planDayOption === 'blank'" [class.shadow]="planDayOption === 'blank'" (click)="planDayOption = 'blank'">空白</button>
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="planDayOption === 'number'" [class.shadow]="planDayOption === 'number'" (click)="planDayOption = 'number'">数字</button>
+        </div>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">备注项</span>
+        <div class="h-12 rounded-2xl bg-[#f1f1f1] border border-[#e6e6e6] p-1 inline-flex items-center shadow-sm">
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="planNoteOption === 'none'" [class.shadow]="planNoteOption === 'none'" (click)="planNoteOption = 'none'">没有</button>
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="planNoteOption === 'blank'" [class.shadow]="planNoteOption === 'blank'" (click)="planNoteOption = 'blank'">空白</button>
+        </div>
+      </div>
+
+      <div class="px-5 h-14 flex items-center text-base text-[#666] border-b border-[#e5e5e5]">单词表内容</div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">序号项</span>
+        <div class="h-12 rounded-2xl bg-[#f1f1f1] border border-[#e6e6e6] p-1 inline-flex items-center shadow-sm">
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="fieldConfig.index.value === 'none'" [class.shadow]="fieldConfig.index.value === 'none'" (click)="setFieldValue('index', 'none')">没有</button>
+          <button class="w-24 h-10 rounded-xl text-base border-x border-[#dcdcdc]" [class.bg-white]="fieldConfig.index.value === 'blank'" [class.shadow]="fieldConfig.index.value === 'blank'" (click)="setFieldValue('index', 'blank')">空白</button>
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="fieldConfig.index.value === 'content'" [class.shadow]="fieldConfig.index.value === 'content'" (click)="setFieldValue('index', 'content')">序号</button>
+        </div>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">单词项</span>
+        <div class="h-12 rounded-2xl bg-[#f1f1f1] border border-[#e6e6e6] p-1 inline-flex items-center shadow-sm">
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="fieldConfig.word.value === 'none'" [class.shadow]="fieldConfig.word.value === 'none'" (click)="setFieldValue('word', 'none')">没有</button>
+          <button class="w-24 h-10 rounded-xl text-base border-x border-[#dcdcdc]" [class.bg-white]="fieldConfig.word.value === 'blank'" [class.shadow]="fieldConfig.word.value === 'blank'" (click)="setFieldValue('word', 'blank')">空白</button>
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="fieldConfig.word.value === 'content'" [class.shadow]="fieldConfig.word.value === 'content'" (click)="setFieldValue('word', 'content')">单词</button>
+        </div>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">音标项</span>
+        <div class="h-12 rounded-2xl bg-[#f1f1f1] border border-[#e6e6e6] p-1 inline-flex items-center shadow-sm">
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="fieldConfig.phonetic.value === 'none'" [class.shadow]="fieldConfig.phonetic.value === 'none'" (click)="setFieldValue('phonetic', 'none')">没有</button>
+          <button class="w-24 h-10 rounded-xl text-base border-x border-[#dcdcdc]" [class.bg-white]="fieldConfig.phonetic.value === 'blank'" [class.shadow]="fieldConfig.phonetic.value === 'blank'" (click)="setFieldValue('phonetic', 'blank')">空白</button>
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="fieldConfig.phonetic.value === 'content'" [class.shadow]="fieldConfig.phonetic.value === 'content'" (click)="setFieldValue('phonetic', 'content')">音标</button>
+        </div>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">释义项</span>
+        <div class="h-12 rounded-2xl bg-[#f1f1f1] border border-[#e6e6e6] p-1 inline-flex items-center shadow-sm">
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="fieldConfig.meaning.value === 'none'" [class.shadow]="fieldConfig.meaning.value === 'none'" (click)="setFieldValue('meaning', 'none')">没有</button>
+          <button class="w-24 h-10 rounded-xl text-base border-x border-[#dcdcdc]" [class.bg-white]="fieldConfig.meaning.value === 'blank'" [class.shadow]="fieldConfig.meaning.value === 'blank'" (click)="setFieldValue('meaning', 'blank')">空白</button>
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="fieldConfig.meaning.value === 'content'" [class.shadow]="fieldConfig.meaning.value === 'content'" (click)="setFieldValue('meaning', 'content')">释义</button>
+        </div>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">备注项</span>
+        <div class="h-12 rounded-2xl bg-[#f1f1f1] border border-[#e6e6e6] p-1 inline-flex items-center shadow-sm">
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="fieldConfig.note.value === 'none'" [class.shadow]="fieldConfig.note.value === 'none'" (click)="setFieldValue('note', 'none')">没有</button>
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="fieldConfig.note.value === 'blank'" [class.shadow]="fieldConfig.note.value === 'blank'" (click)="setFieldValue('note', 'blank')">空白</button>
+        </div>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">对齐方式</span>
+        <div class="h-12 rounded-2xl bg-[#f1f1f1] border border-[#e6e6e6] p-1 inline-flex items-center shadow-sm">
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="align === 'left'" [class.shadow]="align === 'left'" (click)="align = 'left'">靠左</button>
+          <button class="w-24 h-10 rounded-xl text-base border-x border-[#dcdcdc]" [class.bg-white]="align === 'center'" [class.shadow]="align === 'center'" (click)="align = 'center'">居中</button>
+          <button class="w-24 h-10 rounded-xl text-base" [class.bg-white]="align === 'right'" [class.shadow]="align === 'right'" (click)="align = 'right'">默认</button>
+        </div>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">过滤熟词</span>
+        <button class="w-24 h-10 rounded-full p-1 transition-colors" [class.bg-[#1f8ef1]]="filterFamiliar" [class.bg-[#e8e8e8]]="!filterFamiliar" (click)="filterFamiliar = !filterFamiliar">
+          <span class="block w-8 h-8 rounded-full bg-white shadow transition-transform" [style.transform]="filterFamiliar ? 'translateX(3.5rem)' : 'translateX(0)'" ></span>
+        </button>
+      </div>
+
+      <div class="px-5 h-14 flex items-center text-base text-[#666] border-b border-[#e5e5e5]">页面布局</div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">显示页码</span>
+        <button class="w-24 h-10 rounded-full p-1 transition-colors" [class.bg-[#1f8ef1]]="pageLayout.showPageNumbers" [class.bg-[#e8e8e8]]="!pageLayout.showPageNumbers" (click)="pageLayout.showPageNumbers = !pageLayout.showPageNumbers">
+          <span class="block w-8 h-8 rounded-full bg-white shadow transition-transform" [style.transform]="pageLayout.showPageNumbers ? 'translateX(3.5rem)' : 'translateX(0)'" ></span>
+        </button>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">左侧装订留白</span>
+        <button class="w-24 h-10 rounded-full p-1 transition-colors" [class.bg-[#1f8ef1]]="pageLayout.leftMargin > 0" [class.bg-[#e8e8e8]]="pageLayout.leftMargin <= 0" (click)="pageLayout.leftMargin = pageLayout.leftMargin > 0 ? 0 : 12">
+          <span class="block w-8 h-8 rounded-full bg-white shadow transition-transform" [style.transform]="pageLayout.leftMargin > 0 ? 'translateX(3.5rem)' : 'translateX(0)'" ></span>
+        </button>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">右侧装订留白</span>
+        <button class="w-24 h-10 rounded-full p-1 transition-colors" [class.bg-[#1f8ef1]]="pageLayout.rightMargin > 0" [class.bg-[#e8e8e8]]="pageLayout.rightMargin <= 0" (click)="pageLayout.rightMargin = pageLayout.rightMargin > 0 ? 0 : 12">
+          <span class="block w-8 h-8 rounded-full bg-white shadow transition-transform" [style.transform]="pageLayout.rightMargin > 0 ? 'translateX(3.5rem)' : 'translateX(0)'" ></span>
+        </button>
+      </div>
+
+      <div class="bg-white border-b border-[#eaeaea] h-[74px] px-5 flex items-center justify-between">
+        <span class="text-[32px] leading-none scale-[0.5] origin-left">顶部装订留白</span>
+        <button class="w-24 h-10 rounded-full p-1 transition-colors" [class.bg-[#1f8ef1]]="pageLayout.topMargin > 0" [class.bg-[#e8e8e8]]="pageLayout.topMargin <= 0" (click)="pageLayout.topMargin = pageLayout.topMargin > 0 ? 0 : 12">
+          <span class="block w-8 h-8 rounded-full bg-white shadow transition-transform" [style.transform]="pageLayout.topMargin > 0 ? 'translateX(3.5rem)' : 'translateX(0)'" ></span>
+        </button>
+      </div>
+    </section>
+
+    <div #printContent id="print-area" class="fixed -left-[99999px] -top-[99999px] w-[190mm] bg-white text-black">
+      <ng-container *ngIf="canShowPlanTable">
+        <h2 class="text-lg font-semibold mb-3">计划表</h2>
+        <table class="w-full border-collapse text-sm mb-4">
+          <thead>
+            <tr>
+              <th *ngIf="planDayOption !== 'none'" class="border border-slate-300 px-2 py-1">天数</th>
+              <th *ngIf="datePlanningMode !== 'none'" class="border border-slate-300 px-2 py-1">日期</th>
+              <th class="border border-slate-300 px-2 py-1">记忆</th>
+              <th class="border border-slate-300 px-2 py-1">复习1</th>
+              <th class="border border-slate-300 px-2 py-1">复习2</th>
+              <th class="border border-slate-300 px-2 py-1">复习3</th>
+              <th class="border border-slate-300 px-2 py-1">复习4</th>
+              <th class="border border-slate-300 px-2 py-1">复习5</th>
+              <th *ngIf="planNoteOption !== 'none'" class="border border-slate-300 px-2 py-1">备注</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let day of plan; index as di">
+              <td *ngIf="planDayOption !== 'none'" class="border border-slate-300 px-2 py-1">{{ getPlanDayText(day) }}</td>
+              <td *ngIf="datePlanningMode !== 'none'" class="border border-slate-300 px-2 py-1">{{ formatPlanDate(di) }}</td>
+              <td class="border border-slate-300 px-2 py-1">{{ getPlanTask(day, 0) }}</td>
+              <td class="border border-slate-300 px-2 py-1">{{ getPlanTask(day, 1) }}</td>
+              <td class="border border-slate-300 px-2 py-1">{{ getPlanTask(day, 2) }}</td>
+              <td class="border border-slate-300 px-2 py-1">{{ getPlanTask(day, 3) }}</td>
+              <td class="border border-slate-300 px-2 py-1">{{ getPlanTask(day, 4) }}</td>
+              <td class="border border-slate-300 px-2 py-1">{{ getPlanTask(day, 5) }}</td>
+              <td *ngIf="planNoteOption !== 'none'" class="border border-slate-300 px-2 py-1">{{ planNoteOption === 'blank' ? '' : '' }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </ng-container>
+
+      <ng-container *ngIf="canShowWordTable">
+        <h2 class="text-lg font-semibold mb-3">{{ listName || '单词本' }}</h2>
+        <table class="w-full border-collapse text-sm">
+          <thead>
+            <tr>
+              <th *ngFor="let c of visibleColumns" class="border border-slate-300 px-2 py-1">{{ c.label }}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let item of filteredWords; index as i">
+              <td *ngFor="let c of visibleColumns" class="border border-slate-300 px-2 py-1">{{ getCellContent(item, i, c.key) }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </ng-container>
+    </div>
+
+    <div *ngIf="toastMsg" class="fixed inset-x-8 bottom-8 z-50 md:inset-x-auto md:left-1/2 md:-translate-x-1/2 md:w-[420px]">
+      <div class="bg-black/80 text-white text-center rounded p-2 text-sm">{{ toastMsg }}</div>
+    </div>
+  </div>
+</div>

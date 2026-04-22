@@ -1,0 +1,57 @@
+<div class="vocab-page min-h-screen bg-[#f2f2f2] text-[#000]">
+  <div class="max-w-3xl mx-auto">
+    <!-- 顶栏：与截图一致 -->
+    <header
+      class="sticky top-0 z-20 flex h-14 items-center border-b border-[#e5e5e5] bg-white px-4">
+      <button
+        type="button"
+        class="flex h-10 w-10 shrink-0 items-center justify-center text-[#007AFF]"
+        (click)="onHeaderBack()"
+        aria-label="返回">
+        <img src="assets/icons/back.svg" alt="" class="h-5 w-5" />
+      </button>
+      <h1 class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-[17px] font-semibold">
+        {{ isCategoryView ? '选择词库' : (currentCategory?.name || '') }}
+      </h1>
+      <button
+        *ngIf="isCategoryView"
+        type="button"
+        class="ml-auto min-h-[44px] px-2 text-[17px] text-[#007AFF]"
+        (click)="onImport()">
+        导入
+      </button>
+      <div *ngIf="!isCategoryView" class="ml-auto w-10 shrink-0" aria-hidden="true"></div>
+    </header>
+
+    <!-- 加载 -->
+    <div *ngIf="isLoading" class="py-12 text-center text-[15px] text-[#9a9a9a]">加载中…</div>
+
+    <!-- 第一层：分类 -->
+    <ul *ngIf="!isLoading && isCategoryView" class="mt-0 bg-white">
+      <li
+        *ngFor="let category of categories; let last = last"
+        class="flex min-h-[48px] cursor-pointer items-center justify-between border-b border-[#e5e5e5] px-4 active:bg-[#f7f7f7]"
+        [class.border-b-0]="last"
+        (click)="goToCategory(category.id)">
+        <span class="pr-2 text-[17px] leading-snug text-[#000]">
+          {{ category.name }}（{{ displayCategoryCount(category) }}）
+        </span>
+        <span class="shrink-0 text-[20px] font-light leading-none text-[#c8c8c8]" aria-hidden="true">›</span>
+      </li>
+    </ul>
+
+    <!-- 第二层：具体词库（同行样式） -->
+    <ul *ngIf="!isLoading && !isCategoryView" class="mt-0 bg-white">
+      <li
+        *ngFor="let item of currentItems; let last = last"
+        class="flex min-h-[48px] cursor-pointer items-center justify-between border-b border-[#e5e5e5] px-4 active:bg-[#f7f7f7]"
+        [class.border-b-0]="last"
+        (click)="selectVocabItem(item)">
+        <span class="pr-2 text-[17px] leading-snug text-[#000]">
+          {{ item.name }}（{{ item.totalWords }}）
+        </span>
+        <span class="shrink-0 text-[20px] font-light leading-none text-[#c8c8c8]" aria-hidden="true">›</span>
+      </li>
+    </ul>
+  </div>
+</div>

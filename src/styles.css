@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 统一页面容器 */
+.page-container {
+  @apply min-h-screen;
+}
+
+.page-content {
+  @apply max-w-3xl mx-auto px-4;
+}

@@ -1,0 +1,54 @@
+<div class="min-h-screen flex flex-col items-center justify-center bg-white px-6">
+  <!-- Logo 区 -->
+  <div class="mb-6">
+    <div class="w-36 h-36 rounded-lg bg-emerald-700 flex items-center justify-center">
+      <span class="text-white text-3xl font-semibold">Word</span>
+    </div>
+  </div>
+
+  <h1 class="text-2xl font-semibold text-blue-600 mb-8">Daily背单词</h1>
+
+  <!-- 登录方式选择区 -->
+  <div class="w-full max-w-sm space-y-4">
+    <button (click)="wechatLogin()"
+            class="w-full py-3 rounded bg-green-600 text-white text-lg font-medium">
+      通过微信登录
+    </button>
+
+    <button (click)="openOtherLogin()"
+            class="w-full py-3 rounded bg-blue-500 text-white text-lg font-medium">
+      其他登录方式
+    </button>
+  </div>
+
+  <div class="mt-6 text-xs text-gray-500">
+    <label class="inline-flex items-center">
+      <input type="checkbox" 
+      [(ngModel)]="agreedToTerms" 
+      class="mr-2 w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500 focus:ring-2" />
+      我已阅读并同意
+      <a href="#" class="text-blue-500 hover:text-blue-700 ml-1">《用户协议》</a>
+      和
+      <a href="#" class="text-blue-500 hover:text-blue-700 ml-1">《隐私政策》</a>
+    </label>
+  </div>
+</div>
+
+<!-- 选择弹窗 -->
+<div *ngIf="showOtherModal" class="fixed inset-0 bg-black/40 flex  items-center justify-center z-50">
+  <div class="w-full max-w-md bg-white rounded-t-lg p-2">
+    <div class="text-center font-semibold py-3">其他登录方式</div>
+    <ul class="divide-y">
+      <!-- 其它项暂为占位 -->
+      <li class="py-3 text-center hover:bg-gray-50 cursor-pointer">通过QQ登录</li>
+      <li class="py-3 text-center hover:bg-gray-50 cursor-pointer">微信扫码登录</li>
+
+      <!-- 真正需要导航到账号密码登录的条目 -->
+      <li class="py-3 text-center hover:bg-gray-50 cursor-pointer" (click)="goToAccountLogin()">
+        账号密码登录
+      </li>
+
+      <li class="py-3 text-center text-red-500 cursor-pointer" (click)="closeOtherLogin()">取消</li>
+    </ul>
+  </div>
+</div>

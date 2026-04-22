@@ -1,0 +1,48 @@
+<!-- src/app/pages/dictionary/dictionary.component.html -->
+<div class="min-h-screen bg-slate-50">
+  <div class="sticky top-0 z-40 bg-white shadow-sm p-2 flex items-center gap-2">
+    <button class="p-2" (click)="goBack()" title="返回">
+      <img src="assets/icons/arrow-left.svg" class="w-5 h-5" alt="back" />
+    </button>
+
+    <div class="flex-1">
+      <div class="text-sm text-slate-700 truncate">查词: <span class="font-medium">{{ q }}</span></div>
+      <div class="text-xs text-slate-400">选择词典</div>
+    </div>
+
+    <div class="flex items-center gap-2">
+      <select class="px-2 py-1 border rounded" [(ngModel)]="source" (change)="setIframeSrc()">
+        <option *ngFor="let s of sources" [value]="s.key">{{ s.label }}</option>
+      </select>
+
+      <button class="px-3 py-1 border rounded" (click)="setIframeSrc()">加载</button>
+    </div>
+  </div>
+
+  <div class="p-2">
+    <div *ngIf="!q" class="text-center text-slate-500">无查询词</div>
+
+    <div *ngIf="q" class="h-[70vh] bg-white rounded overflow-hidden shadow">
+      <iframe
+        *ngIf="safeSrc"
+        [src]="safeSrc"
+        class="w-full h-full"
+        (load)="onIframeLoad()"
+        sandbox=""
+        style="border:0;"
+      ></iframe>
+
+      <div *ngIf="!iframeLoaded && maybeBlocked" class="p-4 text-center">
+        <div class="text-sm text-slate-600 mb-3">该词典页面无法嵌入，可能不允许被其他站点嵌入（浏览器安全策略）。</div>
+        <div class="flex justify-center gap-2">
+          <button class="px-4 py-2 bg-blue-600 text-white rounded" (click)="openFallback()">在新标签打开移动版</button>
+          <button class="px-4 py-2 border rounded" (click)="setIframeSrc()">重试加载</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-3 text-xs text-slate-400">
+      注：若嵌入被目标站点策略阻止，页面会自动提示并允许在新标签打开移动版。
+    </div>
+  </div>
+</div>

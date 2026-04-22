@@ -1,0 +1,35 @@
+'Log files:
+D:\StudyProjects\AngularProjects\dailyword\backend\node_cache\_logs\2026-04-18T07_07_46_040Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: @nestjs/typeorm@10.0.2
+Found: @nestjs/common@11.1.17
+node_modules/@nestjs/common
+  @nestjs/common@"^11.0.0" from the root project
+  peer @nestjs/common@"^11.0.0" from @nestjs/core@11.1.17
+  node_modules/@nestjs/core
+    @nestjs/core@"^11.0.0" from the root project
+    peer @nestjs/core@"^11.0.0" from @nestjs/platform-express@11.1.17
+    node_modules/@nestjs/platform-express
+      @nestjs/platform-express@"^11.0.0" from the root project
+      peerOptional @nestjs/platform-express@"^11.0.0" from @nestjs/core@11.1.17
+  peer @nestjs/common@"^11.0.0" from @nestjs/platform-express@11.1.17
+  node_modules/@nestjs/platform-express
+    @nestjs/platform-express@"^11.0.0" from the root project
+    peerOptional @nestjs/platform-express@"^11.0.0" from @nestjs/core@11.1.17
+
+Could not resolve dependency:
+peer @nestjs/common@"^8.0.0 || ^9.0.0 || ^10.0.0" from @nestjs/typeorm@10.0.2
+node_modules/@nestjs/typeorm
+  @nestjs/typeorm@"^10.0.0" from the root project
+
+Conflicting peer dependency: @nestjs/common@10.4.22
+node_modules/@nestjs/common
+  peer @nestjs/common@"^8.0.0 || ^9.0.0 || ^10.0.0" from @nestjs/typeorm@10.0.2
+  node_modules/@nestjs/typeorm
+    @nestjs/typeorm@"^10.0.0" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.

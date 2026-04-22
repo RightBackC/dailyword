@@ -1,0 +1,18 @@
+'Log files:
+D:\StudyProjects\AngularProjects\dailyword\node_cache\_logs\2025-11-01T07_36_57_940Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: dailyword@0.0.0
+Found: @angular/common@15.2.10
+node_modules/@angular/common
+  @angular/common@"^15.2.0" from the root project
+
+Could not resolve dependency:
+peer @angular/common@"^20.0.0" from angular-in-memory-web-api@0.20.0
+node_modules/angular-in-memory-web-api
+  angular-in-memory-web-api@"*" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.

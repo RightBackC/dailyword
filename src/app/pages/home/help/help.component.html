@@ -1,0 +1,60 @@
+<div class="help-root min-h-screen bg-[#f5f5f5] pb-10">
+  <div class="max-w-3xl mx-auto">
+    <!-- 顶栏 -->
+    <header class="sticky top-0 z-20 flex h-14 items-center border-b border-[#e5e5e5] bg-white px-4">
+      <button
+        type="button"
+        class="flex h-10 w-10 shrink-0 items-center justify-center"
+        (click)="goBack()"
+        aria-label="返回">
+        <img src="assets/icons/back.svg" alt="返回" class="h-5 w-5" />
+      </button>
+
+      <h1 class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-[17px] font-semibold">
+        帮助与反馈
+      </h1>
+    </header>
+
+    <!-- 帮助 -->
+    <div class="mt-3 bg-white">
+      <!-- 分组标题 -->
+      <div class="px-4 py-2">
+        <span class="text-[13px] text-[#999]">帮助</span>
+      </div>
+      <!-- 使用教程 -->
+      <div
+        class="flex min-h-[44px] cursor-pointer items-center justify-between border-b border-[#e5e5e5] px-4 active:bg-[#f7f7f7]"
+        (click)="openTutorial()">
+        <span class="text-[16px] text-[#333]">使用教程</span>
+        <span class="shrink-0 text-[20px] font-light leading-none text-[#c8c8c8]">›</span>
+      </div>
+      <!-- 常见问题 -->
+      <div
+        class="flex min-h-[44px] cursor-pointer items-center justify-between border-b border-[#e5e5e5] px-4 active:bg-[#f7f7f7]"
+        (click)="openFAQ()">
+        <span class="text-[16px] text-[#333]">常见问题</span>
+        <span class="shrink-0 text-[20px] font-light leading-none text-[#c8c8c8]">›</span>
+      </div>
+    </div>
+
+    <!-- 反馈 -->
+    <div class="mt-3 bg-white">
+      <!-- 分组标题 -->
+      <div class="px-4 py-2">
+        <span class="text-[13px] text-[#999]">反馈</span>
+      </div>
+      <!-- 写邮件反馈 -->
+      <div
+        class="flex min-h-[44px] cursor-pointer items-center justify-between border-b border-[#e5e5e5] px-4 active:bg-[#f7f7f7]"
+        (click)="openFeedback()">
+        <span class="text-[16px] text-[#333]">写邮件反馈</span>
+        <span class="shrink-0 text-[20px] font-light leading-none text-[#c8c8c8]">›</span>
+      </div>
+    </div>
+
+    <!-- 底部说明 -->
+    <p class="mt-5 mx-4 text-[13px] text-[#999]">
+      反馈问题前请先看一下上面的《使用教程》和《常见问题》。
+    </p>
+  </div>
+</div>

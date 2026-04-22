@@ -1,0 +1,249 @@
+<div class="min-h-screen pb-28 bg-slate-50">
+  <div class="max-w-3xl mx-auto">
+    <!-- 半透明遮罩 -->
+    <div *ngIf="dropdownOpen || optionsOpen" class="fixed inset-0 bg-black bg-opacity-30 z-40 transition-opacity" (click)="closeAllMenus()"></div>
+
+    <!-- header -->
+    <div class="flex items-center justify-between px-4 py-1 bg-white shadow-sm sticky top-0 z-40">
+    <button (click)="openPlanTable()" class=" p-2 rounded hover:bg-slate-100">
+      <img src="assets/icons/schedule.svg" class="w-6 h-6" alt="计划表" />
+    </button>
+
+    <div class="flex items-center ">
+      <div class="text-lg font-semibold">{{ listName }}</div>
+      <div class="relative">
+        <button (click)="toggleDropdown()"  [attr.aria-expanded]="dropdownOpen"  class="text-sm text-ellipsis">
+          <svg class="inline-block w-6 h-6 " [class.rotate-180]="dropdownOpen" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M6 9l6 6 6-6"></path>
+          </svg>
+        </button>
+        <div *ngIf="dropdownOpen" class="absolute left-1/2 -translate-x-1/2 mt-2 w-32  transform-gpu transition-all duration-150 ease-out  z-50" role="menu" (pointerdown)="$event.stopPropagation()">
+          <div class="absolute -top-1 left-1/2 -translate-x-1/2 w-3 h-3 transform rotate-45 bg-neutral-600"></div>
+          <div class="bg-neutral-600 text-white rounded-lg shadow-lg overflow-hidden">
+            <ul class="text-center text-sm">
+              <li class="py-3 border-b border-neutral-500 cursor-pointer" (click)="setMode('bilingual'); closeAllMenus()">双语</li>
+              <li class="py-3 border-b border-neutral-500 cursor-pointer" (click)="setMode('en2zh'); closeAllMenus()">英译汉</li>
+              <li class="py-3 border-b border-neutral-500 cursor-pointer" (click)="setMode('zh2en'); closeAllMenus()">汉译英</li>
+              <li class="py-3 border-b border-neutral-500 cursor-pointer" (click)="setMode('dictation'); closeAllMenus()">听写</li>
+              <li class="py-3 border-b border-neutral-500 cursor-pointer" (click)="clearProficiency(); closeAllMenus()">清空不熟练度</li>
+              <li class="relative py-3 cursor-pointer select-none"(click)="toggleSortMenu()">
+                <div class="flex items-center justify-center gap-1">
+                  排序方式
+                  <svg class="w-4 h-4 transition-transform"
+                      [class.rotate-90]="sortMenuOpen"
+                      viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M9 6l6 6-6 6"></path>
+                  </svg>
+                </div>
+                <!-- 子菜单 -->
+                <ul *ngIf="sortMenuOpen"
+                    class="mt-2 bg-neutral-700 rounded-md overflow-hidden text-sm">
+
+                  <li class="py-2 hover:bg-neutral-600"
+                      (click)="applySort('origin'); closeAllMenus()">
+                    初始词典顺序
+                  </li>
+
+                  <li class="py-2 hover:bg-neutral-600"
+                      (click)="applySort('random'); closeAllMenus()">
+                    随机打乱顺序
+                  </li>
+
+                  <li class="py-2 hover:bg-neutral-600"
+                      (click)="sortAlpha(); closeAllMenus()">
+                    字母升序排序
+                  </li>
+
+                  <li class="py-2 hover:bg-neutral-600"
+                      (click)="applySort('proficiency'); closeAllMenus()">
+                    不熟练度排序
+                  </li>
+
+                </ul>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex items-center">
+      <button (click)="togglePlay()" class=" p-2 rounded">
+        <img *ngIf="!playing" src="assets/icons/play.svg" class="w-5 h-5" />
+        <img *ngIf="playing" src="assets/icons/stop.svg" class="w-5 h-5" />
+      </button>
+
+      <div class="relavtive">
+        <button (click)="toggleOptions()"  [attr.aria-expanded]="optionsOpen" class=" p-2 rounded" >
+          <img src="assets/icons/option.svg" class=" w-5 h-5 ml-1"/>
+        </button>
+        <div *ngIf="optionsOpen" class="absolute right-2  mt-2 w-24 transform-gpu transition-all duration-150 ease-out z-50" role="menu" (pointerdown)="$event.stopPropagation()">
+          <div class="absolute -top-1 right-5  w-3 h-3 transform rotate-45 bg-neutral-600"></div>
+          <div class="bg-neutral-600 text-white rounded-lg shadow-lg overflow-hidden">
+            <ul class="text-center text-sm">
+              <li class="px-3 py-3 text-center border-b border-neutral-500 cursor-pointer" (click)="openpractice()">练一练</li>
+              <li class="px-3 py-3 text-center border-b border-neutral-500 cursor-pointer" (click)="openexport()">导出</li>
+              <li class="px-3 py-3 text-center border-b border-neutral-500 cursor-pointer" (click)="dictionarytoast()">词典</li>
+              <li class="px-3 py-3 text-center border-b border-neutral-500 cursor-pointer" (click)="opensearch()">搜索</li>
+              <li class="px-3 py-3 text-center border-b border-neutral-500 cursor-pointer" (click)="opensetting()">设置</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 单词列表（每项支持右滑露出左侧按钮） -->
+  <div>
+    <div *ngFor="let item of words; index as i" class="relative bg-white rounded shadow-sm overflow-hidden mb-1">
+      <!-- 左侧动作区（绝对定位，位于项左侧)。仅在确实右滑露出时显示 -->
+      <div *ngIf="item.swiped || (item.translateX && item.translateX > 0)"
+           class="absolute left-0 top-0 bottom-0 flex items-center z-10"
+           [style.width.px]="180"
+           style="display:flex;align-items:center;background:transparent;">
+        <!-- 每个按钮宽 60px，按钮之间用 border-r 分隔线 -->
+        <button class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-slate-300" (click)="addToWordbook(item, i)" title="加入生词本">
+          <img *ngIf="!item.isStarred" src="assets/icons/star.svg" class="w-6 h-6" alt="star"  />
+          <img *ngIf="item.isStarred" src="assets/icons/star-filled.svg" class="w-6 h-6" alt="star-filled" />
+        </button>
+        <button class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-slate-400" (click)="incProficiency(item, i)" title="熟练度+1">
+          <img src="assets/icons/plus.svg" class="w-6 h-6 " alt="plus" />
+        </button>
+        <button class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-slate-300" (click)="decProficiency(item, i)" title="熟练度-1">
+          <img src="assets/icons/minus.svg" class="w-6 h-6" alt="minus" />
+        </button>
+      </div>
+      <!-- 右侧动作区（左滑露出） -->
+      <div *ngIf="item.translateX && item.translateX < 0"
+          class="absolute right-0 top-0 bottom-0 flex items-center z-10"
+          [style.width.px]="120"
+          style="display:flex;align-items:center;background:transparent;">
+
+        <button
+          class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-slate-300" 
+          (click)="openEdit(item,i)">
+          <img src="assets/icons/edit.svg" class="w-6 h-6" alt="edit" />
+        </button>
+
+        <button
+          class="w-16 h-full flex items-center justify-center border-r border-slate-200 bg-slate-400"
+          (click)="addToFamiliar(item, i)">
+          <img src="assets/icons/delete.svg" class="w-6 h-6" alt="delete" />
+        </button>
+
+      </div>
+
+      <!-- 列表项主体：使用 transform 位移显示滑动效果 -->
+      <div
+        class="relative bg-white select-none"
+        style="touch-action: pan-y;"
+        [style.transform]="'translateX(' + (item.translateX || 0) + 'px)'"
+        [style.transition]="item.swiped ? 'transform 0.18s ease-out' : 'transform 0.08s ease-out'"
+
+        (pointerdown)="onPointerDown($event, item, i)"
+        (pointermove)="onPointerMove($event, item, i)"
+        (pointerup)="onPointerUp($event, item, i)"
+        (pointercancel)="onPointerUp($event, item, i)"
+        (pointerleave)="onPointerUp($event, item, i)"
+      >
+        <!-- 使用网格布局，两列自动等高 -->
+        <div class="grid grid-cols-2 min-h-[2.5rem] border-b border-slate-200 p-1">
+          <!-- 左半列：序号 + 英文及音标 -->
+          <div class="flex items-stretch cursor-pointer" (click)="onLeftClick(item)">
+            <div class="flex items-center justify-center flex-shrink-0" style="width: 36px;"
+                 [ngClass]="getProficiencyClasses(item.proficient)" title="熟练度: {{ item.proficient || 0 }}">
+              <span class="text-sm font-medium select-none" [ngClass]="{ 'text-blue-500': selectedIndex === i, 'text-slate-700': selectedIndex !== i }">{{ i + 1 }}</span>
+            </div>
+
+            <div class="min-w-0 flex-1 flex flex-col items-center justify-center rounded-sm px-2 ml-2" [class.bg-slate-50]="mode === 'zh2en' && !item.showLeft">
+              <div class="text-lg font-normal break-words min-h-[1.75rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <span *ngIf="mode === 'zh2en' && !item.showLeft" class="invisible">占位符</span>
+                <span [class.text-blue-500]="selectedIndex === i" class="break-words" [class.text-base]="settings.fontSize <= -1" [class.text-lg]="settings.fontSize === 0" [class.text-xl]="settings.fontSize === 1" [class.text-2xl]="settings.fontSize === 2" [class.text-[22px]]="settings.fontSize === 3" [class.text-[24px]]="settings.fontSize >= 4">{{ item.showLeft || mode !== 'zh2en' ? item.word : '' }}</span>
+              </div>
+              <div class="text-sm text-slate-400 break-words min-h-[1.75rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <span *ngIf="mode === 'zh2en' && !item.showLeft" class="invisible">占位符</span>
+                <span *ngIf="!(mode === 'zh2en' && !item.showLeft)">{{ item.phonetic }}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 右半列：释义 -->
+          <div class="p-2  border-slate-100 cursor-pointer flex items-stretch" (click)="onRightClick(item,i)">
+            <div class="w-full flex items-start rounded-sm px-2 py-1" [class.bg-slate-50]="!item.showRight && (mode === 'en2zh' || mode === 'zh2en')">
+              <div class="text-base text-gray-500 font-normal break-words w-full leading-relaxed min-h-[3.5rem] flex items-center" [class.invisible]="mode === 'dictation'">
+                <ng-container>
+                  <span *ngIf="item.showRight" class="whitespace-pre-line">{{ item.meaning }}</span>
+                  <span *ngIf="!item.showRight && mode === 'en2zh'"></span>
+                  <span *ngIf="!item.showRight && mode === 'zh2en'"></span>
+                  <span *ngIf="!item.showRight && mode === 'bilingual'" class="whitespace-pre-line">{{ item.meaning }}</span>
+                </ng-container>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 底部打卡栏 -->
+  <div *ngIf="showPunchBar" class="fixed left-0 right-0 bottom-14 ">
+    <div class="bg-slate-50  p-3   flex items-center justify-center">
+      <div class="text-blue-600 text-center text-sm"
+           (touchstart)="startLongPress()"
+           (touchend)="cancelLongPress()"
+           (mousedown)="startLongPress()"
+           (mouseup)="cancelLongPress()"
+           (mouseleave)="cancelLongPress()"
+           (contextmenu)="$event.preventDefault()">
+        长按这里打卡：完成{{ listName }}的记忆，长按打卡
+      </div>
+    </div>
+  </div>
+
+  <!-- 单词编辑弹窗 -->
+  <div *ngIf="editingItem"
+      class="fixed inset-0 bg-black bg-opacity-40 flex items-center justify-center z-50">
+
+    <div class="bg-white rounded-lg p-4 w-80">
+
+      <div class="text-lg font-semibold mb-2">
+        {{ editingItem.word }}
+      </div>
+
+      <input
+        class="w-full border rounded p-2 mb-4"
+        [(ngModel)]="editingMeaning"
+      />
+
+      <div class="flex flex-col gap-2">
+
+        <button
+          class="bg-gray-200 rounded p-2"
+          (click)="restoreMeaning()">
+          原释义
+        </button>
+
+        <button
+          class="bg-blue-500 text-white rounded p-2"
+          (click)="confirmEdit()">
+          确定
+        </button>
+
+        <button
+          class="bg-gray-300 rounded p-2"
+          (click)="cancelEdit()">
+          取消
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+  <!-- 简单提示 toast -->
+  <div *ngIf="toastMsg" class="fixed inset-x-8 bottom-36 z-50">
+    <div class="bg-black/80 text-white text-center rounded p-2 text-sm">{{ toastMsg }}</div>
+  </div>
+  </div>
+</div>

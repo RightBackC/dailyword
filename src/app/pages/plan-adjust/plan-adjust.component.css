@@ -1,0 +1,61 @@
+:host {
+  display: block;
+}
+
+/* 每日新词滚轮 */
+.pa-picker-wrap {
+  position: relative;
+  height: 144px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.pa-picker-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 48px;
+  background: #e8e8e8;
+  border-radius: 8px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.pa-picker {
+  position: relative;
+  z-index: 1;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  height: 144px;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.pa-picker-pad {
+  height: 48px;
+  scroll-snap-align: none;
+  pointer-events: none;
+}
+
+.pa-picker-item {
+  height: 48px;
+  line-height: 48px;
+  text-align: center;
+  font-size: 16px;
+  color: #c4c4c4;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+  cursor: pointer;
+  user-select: none;
+}
+
+.pa-picker-item--active {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000;
+}

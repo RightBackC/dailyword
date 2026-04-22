@@ -1,0 +1,59 @@
+<div class="min-h-screen bg-slate-50 text-[#222]">
+  <div class="max-w-3xl mx-auto min-h-screen bg-[#f2f2f2]">
+    <header class="h-14 bg-white flex items-center justify-between px-4 border-b border-[#e5e5e5]">
+      <button class="text-2xl leading-none text-[#2b95e8] px-1" (click)="goBack()">‹</button>
+      <h1 class="text-lg font-semibold tracking-tight">筛选</h1>
+      <button class="text-lg text-[#2b95e8] px-1" (click)="apply()">完成</button>
+    </header>
+
+    <section class="bg-[#f2f2f2]">
+      <div class="px-5 h-12 flex items-center text-base text-[#666] border-b border-[#e5e5e5]">加入时间</div>
+
+      <button class="w-full bg-white border-b border-[#eaeaea] h-[58px] px-5 flex items-center justify-between" (click)="setTimeRange('today')">
+        <span class="text-base">今天</span>
+        <span class="text-[#2b95e8]" *ngIf="timeRange==='today'">✓</span>
+      </button>
+      <button class="w-full bg-white border-b border-[#eaeaea] h-[58px] px-5 flex items-center justify-between" (click)="setTimeRange('last2')">
+        <span class="text-base">最近两天</span>
+        <span class="text-[#2b95e8]" *ngIf="timeRange==='last2'">✓</span>
+      </button>
+      <button class="w-full bg-white border-b border-[#eaeaea] h-[58px] px-5 flex items-center justify-between" (click)="setTimeRange('last3')">
+        <span class="text-base">最近三天</span>
+        <span class="text-[#2b95e8]" *ngIf="timeRange==='last3'">✓</span>
+      </button>
+      <button class="w-full bg-white border-b border-[#eaeaea] h-[58px] px-5 flex items-center justify-between" (click)="setTimeRange('last7')">
+        <span class="text-base">最近七天</span>
+        <span class="text-[#2b95e8]" *ngIf="timeRange==='last7'">✓</span>
+      </button>
+      <button class="w-full bg-white border-b border-[#eaeaea] h-[58px] px-5 flex items-center justify-between" (click)="setTimeRange('all')">
+        <span class="text-base">全部时间</span>
+        <span class="text-[#2b95e8]" *ngIf="timeRange==='all'">✓</span>
+      </button>
+      <button class="w-full bg-white border-b border-[#eaeaea] h-[58px] px-5 flex items-center justify-between" (click)="setTimeRange('custom')">
+        <span class="text-base">自定义时间段</span>
+        <span class="text-[#2b95e8]" *ngIf="timeRange==='custom'">✓</span>
+      </button>
+
+      <div *ngIf="timeRange==='custom'" class="bg-white border-b border-[#eaeaea] px-5 py-3 grid grid-cols-1 md:grid-cols-2 gap-3">
+        <label class="text-sm text-slate-600">开始日期
+          <input type="date" class="mt-1 w-full border border-slate-300 rounded px-2 py-1.5 text-sm" [(ngModel)]="customStart" />
+        </label>
+        <label class="text-sm text-slate-600">结束日期
+          <input type="date" class="mt-1 w-full border border-slate-300 rounded px-2 py-1.5 text-sm" [(ngModel)]="customEnd" />
+        </label>
+      </div>
+
+      <div class="px-5 h-12 flex items-center text-base text-[#666] border-b border-[#e5e5e5] mt-3">排序方式</div>
+
+      <button class="w-full bg-white border-b border-[#eaeaea] h-[58px] px-5 flex items-center justify-between" (click)="setSort('timeDesc')">
+        <span class="text-base">按时间降序</span>
+        <span class="text-[#2b95e8]" *ngIf="sortBy==='timeDesc'">✓</span>
+      </button>
+      <button class="w-full bg-white border-b border-[#eaeaea] h-[58px] px-5 flex items-center justify-between" (click)="setSort('timeAsc')">
+        <span class="text-base">按时间升序</span>
+        <span class="text-[#2b95e8]" *ngIf="sortBy==='timeAsc'">✓</span>
+      </button>
+    </section>
+  </div>
+</div>
+

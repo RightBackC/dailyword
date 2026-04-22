@@ -1,0 +1,45 @@
+<div class="prc-page">
+  <header class="prc-header">
+    <button type="button" class="prc-header-btn" (click)="goBack()" aria-label="返回">
+      <img src="assets/icons/back.svg" alt="" class="prc-back-icon" />
+    </button>
+    <h1 class="prc-title">复习周期</h1>
+    <button type="button" class="prc-confirm" (click)="confirm()">确定</button>
+  </header>
+
+  <div class="prc-picker-wrap">
+    <div class="prc-picker-bar" aria-hidden="true"></div>
+    <ul
+      #pickerList
+      class="prc-picker"
+      (scroll)="onPickerScroll()">
+      <li class="prc-picker-pad" aria-hidden="true"></li>
+      <li
+        *ngFor="let p of presets; let i = index"
+        class="prc-picker-item"
+        [class.prc-picker-item--active]="selectedPresetIndex === i"
+        (click)="selectPreset(i)">
+        {{ p.pickerText }}
+      </li>
+      <li class="prc-picker-pad" aria-hidden="true"></li>
+    </ul>
+  </div>
+
+  <div class="prc-hint">
+    <p class="prc-hint-line">{{ sentenceLine1 }}</p>
+    <p *ngIf="showEbbinghausNote" class="prc-hint-line prc-hint-line--sub">{{ ebbinghausFootnote }}</p>
+  </div>
+
+  <div class="prc-grid-wrap">
+    <div class="prc-grid">
+      <button
+        *ngFor="let d of dayNumbers"
+        type="button"
+        class="prc-cell"
+        [class.prc-cell--on]="isDayHighlighted(d)"
+        (click)="toggleDay(d)">
+        <span class="prc-cell-num">{{ d }}</span>
+      </button>
+    </div>
+  </div>
+</div>

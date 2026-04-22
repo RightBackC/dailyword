@@ -1,0 +1,1537 @@
+0 verbose cli D:\MyDownloadApps\Nodejs\node.exe D:\MyDownloadApps\Nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.2.3
+2 info using node@v18.19.0
+3 timing npm:load:whichnode Completed in 1ms
+4 timing config:load:defaults Completed in 2ms
+5 timing config:load:file:D:\MyDownloadApps\Nodejs\node_modules\npm\npmrc Completed in 3ms
+6 timing config:load:builtin Completed in 4ms
+7 timing config:load:cli Completed in 2ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:file:D:\StudyProjects\AngularProjects\dailyword\.npmrc Completed in 0ms
+10 timing config:load:project Completed in 2ms
+11 timing config:load:file:C:\Users\27396\.npmrc Completed in 1ms
+12 timing config:load:user Completed in 2ms
+13 timing config:load:file:D:\StudyProjects\AngularProjects\dailyword\node_global\etc\npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 13ms
+17 timing npm:load:configload Completed in 14ms
+18 timing config:load:flatten Completed in 3ms
+19 timing npm:load:mkdirpcache Completed in 0ms
+20 timing npm:load:mkdirplogs Completed in 1ms
+21 verbose title npm install tailwindcss postcss autoprefixer
+22 verbose argv "install" "--save-dev" "tailwindcss" "postcss" "autoprefixer"
+23 timing npm:load:setTitle Completed in 1ms
+24 timing npm:load:display Completed in 0ms
+25 verbose logfile logs-max:10 dir:D:\StudyProjects\AngularProjects\dailyword\node_cache\_logs\2025-10-24T01_08_02_476Z-
+26 verbose logfile D:\StudyProjects\AngularProjects\dailyword\node_cache\_logs\2025-10-24T01_08_02_476Z-debug-0.log
+27 timing npm:load:logFile Completed in 8ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 64ms
+31 timing arborist:ctor Completed in 0ms
+32 silly logfile done cleaning log files
+33 timing idealTree:init Completed in 347ms
+34 timing idealTree:userRequests Completed in 1ms
+35 silly idealTree buildDeps
+36 silly fetch manifest tailwindcss@*
+37 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+38 http fetch GET 200 https://registry.npmjs.org/tailwindcss 3927ms (cache updated)
+39 silly fetch manifest postcss@*
+40 http fetch GET 200 https://registry.npmjs.org/postcss 370ms (cache revalidated)
+41 silly fetch manifest autoprefixer@*
+42 http fetch GET 200 https://registry.npmjs.org/autoprefixer 382ms (cache revalidated)
+43 silly placeDep ROOT autoprefixer@10.4.21 REPLACE for: dailyword@0.0.0 want: *
+44 silly fetch manifest browserslist@^4.24.4
+45 silly placeDep ROOT postcss@8.5.6 REPLACE for: dailyword@0.0.0 want: *
+46 silly placeDep ROOT tailwindcss@4.1.16 OK for: dailyword@0.0.0 want: *
+47 http fetch GET 200 https://registry.npmjs.org/browserslist 294ms (cache revalidated)
+48 timing idealTree:#root Completed in 5026ms
+49 silly fetch manifest tailwindcss@^2.0.0 || ^3.0.0
+50 silly fetch manifest autoprefixer@10.4.13
+51 silly fetch manifest postcss@8.4.31
+52 silly placeDep node_modules/@angular-devkit/build-angular autoprefixer@10.4.13 OK for: @angular-devkit/build-angular@15.2.11 want: 10.4.13
+53 silly placeDep node_modules/@angular-devkit/build-angular postcss@8.4.31 OK for: @angular-devkit/build-angular@15.2.11 want: 8.4.31
+54 silly placeDep ROOT tailwindcss@3.4.18 REPLACE for: @angular-devkit/build-angular@15.2.11 want: ^2.0.0 || ^3.0.0
+55 silly fetch manifest arg@^5.0.2
+56 silly fetch manifest dlv@^1.1.3
+57 silly fetch manifest jiti@^1.21.7
+58 silly fetch manifest resolve@^1.22.8
+59 silly fetch manifest sucrase@^3.35.0
+60 silly fetch manifest chokidar@^3.6.0
+61 silly fetch manifest lilconfig@^3.1.3
+62 silly fetch manifest didyoumean@^1.2.2
+63 silly fetch manifest postcss-js@^4.0.1
+64 silly fetch manifest glob-parent@^6.0.2
+65 silly fetch manifest object-hash@^3.0.0
+66 silly fetch manifest postcss-import@^15.1.0
+67 silly fetch manifest postcss-nested@^6.2.0
+68 silly fetch manifest @alloc/quick-lru@^5.2.0
+69 silly fetch manifest postcss-load-config@^4.0.2 || ^5.0 || ^6.0
+70 silly fetch manifest postcss-selector-parser@^6.1.2
+71 http fetch GET 200 https://registry.npmjs.org/arg 358ms (cache miss)
+72 http fetch GET 200 https://registry.npmjs.org/chokidar 880ms (cache revalidated)
+73 http fetch GET 200 https://registry.npmjs.org/resolve 885ms (cache revalidated)
+74 http fetch GET 200 https://registry.npmjs.org/dlv 888ms (cache miss)
+75 http fetch GET 200 https://registry.npmjs.org/lilconfig 982ms (cache miss)
+76 http fetch GET 200 https://registry.npmjs.org/postcss-js 1060ms (cache miss)
+77 http fetch GET 200 https://registry.npmjs.org/glob-parent 1167ms (cache revalidated)
+78 http fetch GET 200 https://registry.npmjs.org/postcss-load-config 1167ms (cache miss)
+79 http fetch GET 200 https://registry.npmjs.org/@alloc%2fquick-lru 1170ms (cache miss)
+80 http fetch GET 200 https://registry.npmjs.org/postcss-selector-parser 1175ms (cache revalidated)
+81 http fetch GET 200 https://registry.npmjs.org/postcss-nested 1273ms (cache miss)
+82 http fetch GET 200 https://registry.npmjs.org/postcss-import 1359ms (cache miss)
+83 http fetch GET 200 https://registry.npmjs.org/didyoumean 1481ms (cache miss)
+84 http fetch GET 200 https://registry.npmjs.org/object-hash 1559ms (cache miss)
+85 http fetch GET 200 https://registry.npmjs.org/sucrase 1568ms (cache miss)
+86 http fetch GET 200 https://registry.npmjs.org/jiti 1670ms (cache miss)
+87 timing idealTree:node_modules/@angular-devkit/build-angular Completed in 1712ms
+88 silly placeDep node_modules/autoprefixer browserslist@4.27.0 OK for: autoprefixer@10.4.21 want: ^4.24.4
+89 timing idealTree:node_modules/autoprefixer Completed in 3ms
+90 timing idealTree:node_modules/postcss Completed in 0ms
+91 silly fetch manifest postcss@^8.4.47
+92 silly fetch manifest tsx@^4.8.1
+93 http fetch GET 200 https://registry.npmjs.org/tsx 489ms (cache miss)
+94 silly fetch manifest yaml@^2.4.2
+95 http fetch GET 200 https://registry.npmjs.org/yaml 280ms (cache revalidated)
+96 silly placeDep ROOT @alloc/quick-lru@5.2.0 OK for: tailwindcss@3.4.18 want: ^5.2.0
+97 silly placeDep ROOT arg@5.0.2 OK for: tailwindcss@3.4.18 want: ^5.0.2
+98 silly placeDep node_modules/tailwindcss chokidar@3.6.0 OK for: tailwindcss@3.4.18 want: ^3.6.0
+99 silly placeDep ROOT didyoumean@1.2.2 OK for: tailwindcss@3.4.18 want: ^1.2.2
+100 silly placeDep ROOT dlv@1.1.3 OK for: tailwindcss@3.4.18 want: ^1.1.3
+101 silly placeDep node_modules/tailwindcss glob-parent@6.0.2 OK for: tailwindcss@3.4.18 want: ^6.0.2
+102 silly placeDep ROOT jiti@1.21.7 OK for: tailwindcss@3.4.18 want: ^1.21.7
+103 silly placeDep ROOT lilconfig@3.1.3 OK for: tailwindcss@3.4.18 want: ^3.1.3
+104 silly placeDep ROOT object-hash@3.0.0 OK for: tailwindcss@3.4.18 want: ^3.0.0
+105 silly placeDep ROOT postcss-import@15.1.0 OK for: tailwindcss@3.4.18 want: ^15.1.0
+106 silly fetch manifest read-cache@^1.0.0
+107 silly placeDep ROOT postcss-js@4.1.0 OK for: tailwindcss@3.4.18 want: ^4.0.1
+108 silly fetch manifest camelcase-css@^2.0.1
+109 silly placeDep node_modules/tailwindcss postcss-load-config@6.0.1 OK for: tailwindcss@3.4.18 want: ^4.0.2 || ^5.0 || ^6.0
+110 silly placeDep node_modules/tailwindcss yaml@2.8.1 OK for: postcss-load-config@6.0.1 want: ^2.4.2
+111 silly placeDep ROOT postcss-nested@6.2.0 OK for: tailwindcss@3.4.18 want: ^6.2.0
+112 silly fetch manifest postcss-selector-parser@^6.1.1
+113 silly placeDep node_modules/tailwindcss postcss-selector-parser@6.1.2 OK for: tailwindcss@3.4.18 want: ^6.1.2
+114 silly placeDep node_modules/tailwindcss resolve@1.22.11 OK for: tailwindcss@3.4.18 want: ^1.22.8
+115 silly placeDep ROOT sucrase@3.35.0 OK for: tailwindcss@3.4.18 want: ^3.35.0
+116 silly fetch manifest @jridgewell/gen-mapping@^0.3.2
+117 silly fetch manifest commander@^4.0.0
+118 silly fetch manifest glob@^10.3.10
+119 silly fetch manifest mz@^2.7.0
+120 silly fetch manifest pirates@^4.0.1
+121 silly fetch manifest ts-interface-checker@^0.1.9
+122 http fetch GET 200 https://registry.npmjs.org/read-cache 311ms (cache miss)
+123 http fetch GET 200 https://registry.npmjs.org/commander 372ms (cache revalidated)
+124 http fetch GET 200 https://registry.npmjs.org/glob 375ms (cache revalidated)
+125 http fetch GET 200 https://registry.npmjs.org/ts-interface-checker 381ms (cache miss)
+126 http fetch GET 200 https://registry.npmjs.org/@jridgewell%2fgen-mapping 389ms (cache revalidated)
+127 http fetch GET 200 https://registry.npmjs.org/pirates 390ms (cache miss)
+128 http fetch GET 200 https://registry.npmjs.org/mz 391ms (cache miss)
+129 http fetch GET 200 https://registry.npmjs.org/camelcase-css 407ms (cache miss)
+130 timing idealTree:node_modules/tailwindcss Completed in 1210ms
+131 timing idealTree:node_modules/@alloc/quick-lru Completed in 1ms
+132 timing idealTree:node_modules/arg Completed in 0ms
+133 timing idealTree:node_modules/didyoumean Completed in 0ms
+134 timing idealTree:node_modules/dlv Completed in 0ms
+135 timing idealTree:node_modules/jiti Completed in 0ms
+136 timing idealTree:node_modules/lilconfig Completed in 0ms
+137 timing idealTree:node_modules/object-hash Completed in 0ms
+138 silly placeDep ROOT read-cache@1.0.0 OK for: postcss-import@15.1.0 want: ^1.0.0
+139 silly fetch manifest pify@^2.3.0
+140 http fetch GET 200 https://registry.npmjs.org/pify 377ms (cache revalidated)
+141 timing idealTree:node_modules/postcss-import Completed in 379ms
+142 silly placeDep ROOT camelcase-css@2.0.1 OK for: postcss-js@4.1.0 want: ^2.0.1
+143 timing idealTree:node_modules/postcss-js Completed in 2ms
+144 timing idealTree:node_modules/camelcase-css Completed in 0ms
+145 silly placeDep node_modules/postcss-nested postcss-selector-parser@6.1.2 OK for: postcss-nested@6.2.0 want: ^6.1.1
+146 timing idealTree:node_modules/postcss-nested Completed in 2ms
+147 silly placeDep node_modules/read-cache pify@2.3.0 OK for: read-cache@1.0.0 want: ^2.3.0
+148 timing idealTree:node_modules/read-cache Completed in 1ms
+149 silly placeDep node_modules/sucrase @jridgewell/gen-mapping@0.3.13 OK for: sucrase@3.35.0 want: ^0.3.2
+150 silly placeDep node_modules/sucrase commander@4.1.1 OK for: sucrase@3.35.0 want: ^4.0.0
+151 silly placeDep node_modules/sucrase glob@10.4.5 OK for: sucrase@3.35.0 want: ^10.3.10
+152 silly fetch manifest minipass@^7.1.2
+153 silly fetch manifest minimatch@^9.0.4
+154 silly placeDep ROOT mz@2.7.0 OK for: sucrase@3.35.0 want: ^2.7.0
+155 silly fetch manifest any-promise@^1.0.0
+156 silly fetch manifest thenify-all@^1.0.0
+157 silly placeDep ROOT pirates@4.0.7 OK for: sucrase@3.35.0 want: ^4.0.1
+158 silly placeDep ROOT ts-interface-checker@0.1.13 OK for: sucrase@3.35.0 want: ^0.1.9
+159 http fetch GET 200 https://registry.npmjs.org/minipass 391ms (cache revalidated)
+160 http fetch GET 200 https://registry.npmjs.org/minimatch 394ms (cache revalidated)
+161 http fetch GET 200 https://registry.npmjs.org/thenify-all 396ms (cache miss)
+162 http fetch GET 200 https://registry.npmjs.org/any-promise 397ms (cache miss)
+163 timing idealTree:node_modules/sucrase Completed in 406ms
+164 silly placeDep ROOT any-promise@1.3.0 OK for: mz@2.7.0 want: ^1.0.0
+165 silly placeDep ROOT thenify-all@1.6.0 OK for: mz@2.7.0 want: ^1.0.0
+166 silly fetch manifest thenify@>= 3.1.0 < 4
+167 http fetch GET 200 https://registry.npmjs.org/thenify 381ms (cache miss)
+168 timing idealTree:node_modules/mz Completed in 385ms
+169 timing idealTree:node_modules/any-promise Completed in 0ms
+170 timing idealTree:node_modules/pirates Completed in 0ms
+171 silly placeDep ROOT thenify@3.3.1 OK for: thenify-all@1.6.0 want: >= 3.1.0 < 4
+172 timing idealTree:node_modules/thenify-all Completed in 1ms
+173 timing idealTree:node_modules/thenify Completed in 0ms
+174 timing idealTree:node_modules/ts-interface-checker Completed in 0ms
+175 timing idealTree:node_modules/@angular-devkit/build-angular/node_modules/autoprefixer Completed in 0ms
+176 timing idealTree:node_modules/@angular-devkit/build-angular/node_modules/postcss Completed in 0ms
+177 timing idealTree:node_modules/autoprefixer/node_modules/browserslist Completed in 0ms
+178 timing idealTree:node_modules/postcss-nested/node_modules/postcss-selector-parser Completed in 0ms
+179 timing idealTree:node_modules/read-cache/node_modules/pify Completed in 0ms
+180 timing idealTree:node_modules/sucrase/node_modules/@jridgewell/gen-mapping Completed in 0ms
+181 timing idealTree:node_modules/sucrase/node_modules/commander Completed in 0ms
+182 silly placeDep node_modules/sucrase minimatch@9.0.5 OK for: glob@10.4.5 want: ^9.0.4
+183 silly placeDep node_modules/sucrase minipass@7.1.2 OK for: glob@10.4.5 want: ^7.1.2
+184 timing idealTree:node_modules/sucrase/node_modules/glob Completed in 3ms
+185 timing idealTree:node_modules/sucrase/node_modules/minimatch Completed in 0ms
+186 timing idealTree:node_modules/sucrase/node_modules/minipass Completed in 0ms
+187 silly fetch manifest glob-parent@~5.1.2
+188 silly placeDep node_modules/tailwindcss/node_modules/chokidar glob-parent@5.1.2 OK for: chokidar@3.6.0 want: ~5.1.2
+189 timing idealTree:node_modules/tailwindcss/node_modules/chokidar Completed in 2ms
+190 timing idealTree:node_modules/tailwindcss/node_modules/glob-parent Completed in 0ms
+191 timing idealTree:node_modules/tailwindcss/node_modules/postcss-load-config Completed in 0ms
+192 timing idealTree:node_modules/tailwindcss/node_modules/postcss-selector-parser Completed in 0ms
+193 timing idealTree:node_modules/tailwindcss/node_modules/resolve Completed in 0ms
+194 timing idealTree:node_modules/tailwindcss/node_modules/yaml Completed in 0ms
+195 timing idealTree:node_modules/tailwindcss/node_modules/chokidar/node_modules/glob-parent Completed in 0ms
+196 timing idealTree:buildDeps Completed in 9138ms
+197 timing idealTree:fixDepFlags Completed in 5ms
+198 timing idealTree Completed in 9497ms
+199 timing reify:loadTrees Completed in 9498ms
+200 timing reify:diffTrees Completed in 29ms
+201 silly reify mark retired [
+201 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\__ngcc_entry_points__.json'
+201 silly reify ]
+202 silly reify mark retired [
+202 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\autoprefixer',
+202 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\autoprefixer',
+202 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\autoprefixer.cmd',
+202 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\autoprefixer.ps1'
+202 silly reify ]
+203 silly reify mark retired [
+203 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\postcss'
+203 silly reify ]
+204 silly reify moves {
+204 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\__ngcc_entry_points__.json': 'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.__ngcc_entry_points__.json-dTeCu3bY',
+204 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\autoprefixer': 'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.autoprefixer-a9qaYvUd',
+204 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\autoprefixer': 'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\.autoprefixer-o6RA4D3e',
+204 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\autoprefixer.cmd': 'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\.autoprefixer.cmd-FJ9Fx0kv',
+204 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\autoprefixer.ps1': 'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\.autoprefixer.ps1-MS3VHd5R',
+204 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\postcss': 'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.postcss-QsIK67YH'
+204 silly reify }
+205 timing reify:retireShallow Completed in 8ms
+206 timing reify:createSparse Completed in 28ms
+207 timing reify:loadBundles Completed in 0ms
+208 silly audit bulk request {
+208 silly audit   '@ampproject/remapping': [ '2.2.0' ],
+208 silly audit   '@angular-devkit/architect': [ '0.1502.11' ],
+208 silly audit   rxjs: [ '6.6.7', '7.8.2' ],
+208 silly audit   tslib: [ '1.14.1', '2.5.0', '2.8.1' ],
+208 silly audit   '@angular-devkit/build-angular': [ '15.2.11' ],
+208 silly audit   '@angular-devkit/build-webpack': [ '0.1502.11' ],
+208 silly audit   '@angular-devkit/core': [ '15.2.11' ],
+208 silly audit   '@angular-devkit/schematics': [ '15.2.11' ],
+208 silly audit   '@angular/animations': [ '15.2.10' ],
+208 silly audit   '@angular/cli': [ '15.2.11' ],
+208 silly audit   '@angular/common': [ '15.2.10' ],
+208 silly audit   '@angular/compiler': [ '15.2.10' ],
+208 silly audit   '@angular/compiler-cli': [ '15.2.10' ],
+208 silly audit   '@babel/core': [ '7.19.3', '7.20.12' ],
+208 silly audit   semver: [ '6.3.1', '5.7.2', '7.5.3' ],
+208 silly audit   'magic-string': [ '0.27.0', '0.29.0' ],
+208 silly audit   '@angular/core': [ '15.2.10' ],
+208 silly audit   '@angular/forms': [ '15.2.10' ],
+208 silly audit   '@angular/platform-browser': [ '15.2.10' ],
+208 silly audit   '@angular/platform-browser-dynamic': [ '15.2.10' ],
+208 silly audit   '@angular/router': [ '15.2.10' ],
+208 silly audit   '@assemblyscript/loader': [ '0.10.1' ],
+208 silly audit   '@babel/code-frame': [ '7.27.1' ],
+208 silly audit   '@babel/compat-data': [ '7.28.4' ],
+208 silly audit   '@babel/generator': [ '7.20.14', '7.28.3' ],
+208 silly audit   '@jridgewell/gen-mapping': [ '0.3.13', '0.1.1' ],
+208 silly audit   '@babel/helper-annotate-as-pure': [ '7.18.6', '7.27.3' ],
+208 silly audit   '@babel/helper-compilation-targets': [ '7.27.2' ],
+208 silly audit   browserslist: [ '4.27.0', '4.21.5' ],
+208 silly audit   '@babel/helper-create-class-features-plugin': [ '7.28.3' ],
+208 silly audit   '@babel/helper-create-regexp-features-plugin': [ '7.27.1' ],
+208 silly audit   '@babel/helper-define-polyfill-provider': [ '0.3.3' ],
+208 silly audit   '@babel/helper-environment-visitor': [ '7.24.7' ],
+208 silly audit   '@babel/helper-globals': [ '7.28.0' ],
+208 silly audit   '@babel/helper-member-expression-to-functions': [ '7.27.1' ],
+208 silly audit   '@babel/helper-module-imports': [ '7.27.1' ],
+208 silly audit   '@babel/helper-module-transforms': [ '7.28.3' ],
+208 silly audit   '@babel/helper-optimise-call-expression': [ '7.27.1' ],
+208 silly audit   '@babel/helper-plugin-utils': [ '7.27.1' ],
+208 silly audit   '@babel/helper-remap-async-to-generator': [ '7.27.1' ],
+208 silly audit   '@babel/helper-replace-supers': [ '7.27.1' ],
+208 silly audit   '@babel/helper-skip-transparent-expression-wrappers': [ '7.27.1' ],
+208 silly audit   '@babel/helper-split-export-declaration': [ '7.18.6' ],
+208 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+208 silly audit   '@babel/helper-validator-identifier': [ '7.27.1' ],
+208 silly audit   '@babel/helper-validator-option': [ '7.27.1' ],
+208 silly audit   '@babel/helper-wrap-function': [ '7.28.3' ],
+208 silly audit   '@babel/template': [ '7.27.2', '7.20.7' ],
+208 silly audit   '@babel/helpers': [ '7.28.4' ],
+208 silly audit   '@babel/parser': [ '7.28.4' ],
+208 silly audit   '@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-proposal-async-generator-functions': [ '7.20.7' ],
+208 silly audit   '@babel/plugin-proposal-class-properties': [ '7.18.6' ],
+208 silly audit   '@babel/plugin-proposal-class-static-block': [ '7.21.0' ],
+208 silly audit   '@babel/plugin-proposal-dynamic-import': [ '7.18.6' ],
+208 silly audit   '@babel/plugin-proposal-export-namespace-from': [ '7.18.9' ],
+208 silly audit   '@babel/plugin-proposal-json-strings': [ '7.18.6' ],
+208 silly audit   '@babel/plugin-proposal-logical-assignment-operators': [ '7.20.7' ],
+208 silly audit   '@babel/plugin-proposal-nullish-coalescing-operator': [ '7.18.6' ],
+208 silly audit   '@babel/plugin-proposal-numeric-separator': [ '7.18.6' ],
+208 silly audit   '@babel/plugin-proposal-object-rest-spread': [ '7.20.7' ],
+208 silly audit   '@babel/plugin-proposal-optional-catch-binding': [ '7.18.6' ],
+208 silly audit   '@babel/plugin-proposal-optional-chaining': [ '7.21.0' ],
+208 silly audit   '@babel/plugin-proposal-private-methods': [ '7.18.6' ],
+208 silly audit   '@babel/plugin-proposal-private-property-in-object': [ '7.21.11' ],
+208 silly audit   '@babel/plugin-proposal-unicode-property-regex': [ '7.18.6' ],
+208 silly audit   '@babel/plugin-syntax-async-generators': [ '7.8.4' ],
+208 silly audit   '@babel/plugin-syntax-class-properties': [ '7.12.13' ],
+208 silly audit   '@babel/plugin-syntax-class-static-block': [ '7.14.5' ],
+208 silly audit   '@babel/plugin-syntax-dynamic-import': [ '7.8.3' ],
+208 silly audit   '@babel/plugin-syntax-export-namespace-from': [ '7.8.3' ],
+208 silly audit   '@babel/plugin-syntax-import-assertions': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-syntax-json-strings': [ '7.8.3' ],
+208 silly audit   '@babel/plugin-syntax-logical-assignment-operators': [ '7.10.4' ],
+208 silly audit   '@babel/plugin-syntax-nullish-coalescing-operator': [ '7.8.3' ],
+208 silly audit   '@babel/plugin-syntax-numeric-separator': [ '7.10.4' ],
+208 silly audit   '@babel/plugin-syntax-object-rest-spread': [ '7.8.3' ],
+208 silly audit   '@babel/plugin-syntax-optional-catch-binding': [ '7.8.3' ],
+208 silly audit   '@babel/plugin-syntax-optional-chaining': [ '7.8.3' ],
+208 silly audit   '@babel/plugin-syntax-private-property-in-object': [ '7.14.5' ],
+208 silly audit   '@babel/plugin-syntax-top-level-await': [ '7.14.5' ],
+208 silly audit   '@babel/plugin-transform-arrow-functions': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-async-to-generator': [ '7.20.7' ],
+208 silly audit   '@babel/plugin-transform-block-scoped-functions': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-block-scoping': [ '7.28.4' ],
+208 silly audit   '@babel/plugin-transform-classes': [ '7.28.4' ],
+208 silly audit   '@babel/plugin-transform-computed-properties': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-destructuring': [ '7.28.0' ],
+208 silly audit   '@babel/plugin-transform-dotall-regex': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-duplicate-keys': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-exponentiation-operator': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-for-of': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-function-name': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-literals': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-member-expression-literals': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-modules-amd': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-modules-commonjs': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-modules-systemjs': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-modules-umd': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-named-capturing-groups-regex': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-new-target': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-object-super': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-optional-chaining': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-parameters': [ '7.27.7' ],
+208 silly audit   '@babel/plugin-transform-property-literals': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-regenerator': [ '7.28.4' ],
+208 silly audit   '@babel/plugin-transform-reserved-words': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-runtime': [ '7.19.6' ],
+208 silly audit   '@babel/plugin-transform-shorthand-properties': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-spread': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-sticky-regex': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-template-literals': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-typeof-symbol': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-unicode-escapes': [ '7.27.1' ],
+208 silly audit   '@babel/plugin-transform-unicode-regex': [ '7.27.1' ],
+208 silly audit   '@babel/preset-env': [ '7.20.2' ],
+208 silly audit   '@babel/preset-modules': [ '0.1.6' ],
+208 silly audit   '@babel/runtime': [ '7.20.13' ],
+208 silly audit   '@babel/traverse': [ '7.28.4' ],
+208 silly audit   jsesc: [ '3.1.0', '2.5.2' ],
+208 silly audit   '@babel/types': [ '7.28.4' ],
+208 silly audit   '@colors/colors': [ '1.5.0' ],
+208 silly audit   '@discoveryjs/json-ext': [ '0.5.7' ],
+208 silly audit   '@esbuild/android-arm': [ '0.17.8' ],
+208 silly audit   '@esbuild/android-arm64': [ '0.17.8' ],
+208 silly audit   '@esbuild/android-x64': [ '0.17.8' ],
+208 silly audit   '@esbuild/darwin-arm64': [ '0.17.8' ],
+208 silly audit   '@esbuild/darwin-x64': [ '0.17.8' ],
+208 silly audit   '@esbuild/freebsd-arm64': [ '0.17.8' ],
+208 silly audit   '@esbuild/freebsd-x64': [ '0.17.8' ],
+208 silly audit   '@esbuild/linux-arm': [ '0.17.8' ],
+208 silly audit   '@esbuild/linux-arm64': [ '0.17.8' ],
+208 silly audit   '@esbuild/linux-ia32': [ '0.17.8' ],
+208 silly audit   '@esbuild/linux-loong64': [ '0.17.8' ],
+208 silly audit   '@esbuild/linux-mips64el': [ '0.17.8' ],
+208 silly audit   '@esbuild/linux-ppc64': [ '0.17.8' ],
+208 silly audit   '@esbuild/linux-riscv64': [ '0.17.8' ],
+208 silly audit   '@esbuild/linux-s390x': [ '0.17.8' ],
+208 silly audit   '@esbuild/linux-x64': [ '0.17.8' ],
+208 silly audit   '@esbuild/netbsd-x64': [ '0.17.8' ],
+208 silly audit   '@esbuild/openbsd-x64': [ '0.17.8' ],
+208 silly audit   '@esbuild/sunos-x64': [ '0.17.8' ],
+208 silly audit   '@esbuild/win32-arm64': [ '0.17.8' ],
+208 silly audit   '@esbuild/win32-ia32': [ '0.17.8' ],
+208 silly audit   '@esbuild/win32-x64': [ '0.17.8' ],
+208 silly audit   '@gar/promisify': [ '1.1.3' ],
+208 silly audit   '@isaacs/cliui': [ '8.0.2' ],
+208 silly audit   'ansi-regex': [ '6.2.2', '5.0.1' ],
+208 silly audit   'ansi-styles': [ '6.2.3', '4.3.0' ],
+208 silly audit   'emoji-regex': [ '9.2.2', '8.0.0' ],
+208 silly audit   'string-width': [ '5.1.2', '4.2.3' ],
+208 silly audit   'strip-ansi': [ '7.1.2', '6.0.1' ],
+208 silly audit   'wrap-ansi': [ '8.1.0', '7.0.0' ],
+208 silly audit   '@istanbuljs/load-nyc-config': [ '1.1.0' ],
+208 silly audit   '@istanbuljs/schema': [ '0.1.3' ],
+208 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+208 silly audit   '@jridgewell/set-array': [ '1.2.1' ],
+208 silly audit   '@jridgewell/source-map': [ '0.3.11' ],
+208 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+208 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+208 silly audit   '@leichtgewicht/ip-codec': [ '2.0.5' ],
+208 silly audit   '@ngtools/webpack': [ '15.2.11' ],
+208 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+208 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+208 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+208 silly audit   '@npmcli/fs': [ '3.1.1', '2.1.2' ],
+208 silly audit   '@npmcli/git': [ '4.1.0' ],
+208 silly audit   'lru-cache': [ '7.18.3', '5.1.1', '10.4.3', '6.0.0' ],
+208 silly audit   which: [ '3.0.1', '2.0.2', '1.3.1' ],
+208 silly audit   '@npmcli/installed-package-contents': [ '2.1.0' ],
+208 silly audit   '@npmcli/move-file': [ '2.0.1' ],
+208 silly audit   mkdirp: [ '1.0.4', '0.5.6' ],
+208 silly audit   '@npmcli/node-gyp': [ '3.0.0' ],
+208 silly audit   '@npmcli/promise-spawn': [ '6.0.2' ],
+208 silly audit   '@npmcli/run-script': [ '6.0.2' ],
+208 silly audit   '@pkgjs/parseargs': [ '0.11.0' ],
+208 silly audit   '@schematics/angular': [ '15.2.11' ],
+208 silly audit   '@sigstore/bundle': [ '1.1.0' ],
+208 silly audit   '@sigstore/protobuf-specs': [ '0.2.1' ],
+208 silly audit   '@sigstore/sign': [ '1.0.0' ],
+208 silly audit   'make-fetch-happen': [ '11.1.1', '10.2.1' ],
+208 silly audit   minipass: [ '5.0.0', '7.1.2', '3.3.6', '4.2.8' ],
+208 silly audit   'minipass-fetch': [ '3.0.5', '2.1.2' ],
+208 silly audit   '@sigstore/tuf': [ '1.0.3' ],
+208 silly audit   '@socket.io/component-emitter': [ '3.1.2' ],
+208 silly audit   '@tootallnate/once': [ '2.0.0' ],
+208 silly audit   '@tufjs/canonical-json': [ '1.0.0' ],
+208 silly audit   '@tufjs/models': [ '1.0.4' ],
+208 silly audit   minimatch: [ '9.0.5', '3.1.2', '5.1.6' ],
+208 silly audit   '@types/body-parser': [ '1.19.6' ],
+208 silly audit   '@types/bonjour': [ '3.5.13' ],
+208 silly audit   '@types/connect': [ '3.4.38' ],
+208 silly audit   '@types/connect-history-api-fallback': [ '1.5.4' ],
+208 silly audit   '@types/cors': [ '2.8.19' ],
+208 silly audit   '@types/eslint': [ '9.6.1' ],
+208 silly audit   '@types/eslint-scope': [ '3.7.7' ],
+208 silly audit   '@types/estree': [ '0.0.51' ],
+208 silly audit   '@types/express': [ '4.17.23' ],
+208 silly audit   '@types/express-serve-static-core': [ '5.1.0', '4.19.7' ],
+208 silly audit   '@types/http-errors': [ '2.0.5' ],
+208 silly audit   '@types/http-proxy': [ '1.17.16' ],
+208 silly audit   '@types/jasmine': [ '4.3.6' ],
+208 silly audit   '@types/json-schema': [ '7.0.15' ],
+208 silly audit   '@types/mime': [ '1.3.5' ],
+208 silly audit   '@types/node': [ '24.9.1' ],
+208 silly audit   '@types/node-forge': [ '1.3.14' ],
+208 silly audit   '@types/parse-json': [ '4.0.2' ],
+208 silly audit   '@types/qs': [ '6.14.0' ],
+208 silly audit   '@types/range-parser': [ '1.2.7' ],
+208 silly audit   '@types/retry': [ '0.12.0' ],
+208 silly audit   '@types/send': [ '1.2.0', '0.17.5' ],
+208 silly audit   '@types/serve-index': [ '1.9.4' ],
+208 silly audit   '@types/serve-static': [ '1.15.9' ],
+208 silly audit   '@types/sockjs': [ '0.3.36' ],
+208 silly audit   '@types/ws': [ '8.18.1' ],
+208 silly audit   '@webassemblyjs/ast': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/floating-point-hex-parser': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/helper-api-error': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/helper-buffer': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/helper-numbers': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/helper-wasm-bytecode': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/helper-wasm-section': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/ieee754': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/leb128': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/utf8': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/wasm-edit': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/wasm-gen': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/wasm-opt': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/wasm-parser': [ '1.11.1' ],
+208 silly audit   '@webassemblyjs/wast-printer': [ '1.11.1' ],
+208 silly audit   '@xtuc/ieee754': [ '1.2.0' ],
+208 silly audit   '@xtuc/long': [ '4.2.2' ],
+208 silly audit   '@yarnpkg/lockfile': [ '1.1.0' ],
+208 silly audit   abab: [ '2.0.6' ],
+208 silly audit   abbrev: [ '1.1.1' ],
+208 silly audit   accepts: [ '1.3.8' ],
+208 silly audit   negotiator: [ '0.6.3', '0.6.4' ],
+208 silly audit   acorn: [ '8.15.0' ],
+208 silly audit   'acorn-import-assertions': [ '1.9.0' ],
+208 silly audit   'adjust-sourcemap-loader': [ '4.0.0' ],
+208 silly audit   'loader-utils': [ '2.0.4', '3.2.1' ],
+208 silly audit   'agent-base': [ '6.0.2' ],
+208 silly audit   agentkeepalive: [ '4.6.0' ],
+208 silly audit   'aggregate-error': [ '3.1.0' ],
+208 silly audit   ajv: [ '8.12.0', '6.12.6' ],
+208 silly audit   'ajv-formats': [ '2.1.1' ],
+208 silly audit   'ajv-keywords': [ '5.1.0', '3.5.2' ],
+208 silly audit   'ansi-colors': [ '4.1.3' ],
+208 silly audit   'ansi-escapes': [ '4.3.2' ],
+208 silly audit   'ansi-html-community': [ '0.0.8' ],
+208 silly audit   anymatch: [ '3.1.3' ],
+208 silly audit   aproba: [ '2.1.0' ],
+208 silly audit   'are-we-there-yet': [ '3.0.1' ],
+208 silly audit   argparse: [ '1.0.10' ],
+208 silly audit   'array-flatten': [ '1.1.1' ],
+208 silly audit   'babel-loader': [ '9.1.2' ],
+208 silly audit   'babel-plugin-istanbul': [ '6.1.1' ],
+208 silly audit   'babel-plugin-polyfill-corejs2': [ '0.3.3' ],
+208 silly audit   'babel-plugin-polyfill-corejs3': [ '0.6.0' ],
+208 silly audit   'babel-plugin-polyfill-regenerator': [ '0.4.1' ],
+208 silly audit   'balanced-match': [ '1.0.2' ],
+208 silly audit   'base64-js': [ '1.5.1' ],
+208 silly audit   base64id: [ '2.0.0' ],
+208 silly audit   'baseline-browser-mapping': [ '2.8.19' ],
+208 silly audit   batch: [ '0.6.1' ],
+208 silly audit   'big.js': [ '5.2.2' ],
+208 silly audit   'binary-extensions': [ '2.3.0' ],
+208 silly audit   bl: [ '4.1.0' ],
+208 silly audit   'body-parser': [ '1.20.3' ],
+208 silly audit   debug: [ '2.6.9', '4.4.3', '4.3.7' ],
+208 silly audit   ms: [ '2.0.0', '2.1.3' ],
+208 silly audit   'bonjour-service': [ '1.3.0' ],
+208 silly audit   boolbase: [ '1.0.0' ],
+208 silly audit   'brace-expansion': [ '2.0.2', '1.1.12' ],
+208 silly audit   braces: [ '3.0.3' ],
+208 silly audit   buffer: [ '5.7.1' ],
+208 silly audit   'buffer-from': [ '1.1.2' ],
+208 silly audit   bytes: [ '3.1.2' ],
+208 silly audit   cacache: [ '17.0.4', '16.1.3' ],
+208 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+208 silly audit   'call-bound': [ '1.0.4' ],
+208 silly audit   callsites: [ '3.1.0' ],
+208 silly audit   camelcase: [ '5.3.1' ],
+208 silly audit   'caniuse-lite': [ '1.0.30001751' ],
+208 silly audit   chalk: [ '4.1.2' ],
+208 silly audit   chardet: [ '0.7.0' ],
+208 silly audit   chokidar: [ '3.5.3', '3.6.0' ],
+208 silly audit   chownr: [ '2.0.0' ],
+208 silly audit   'chrome-trace-event': [ '1.0.4' ],
+208 silly audit   'clean-stack': [ '2.2.0' ],
+208 silly audit   'cli-cursor': [ '3.1.0' ],
+208 silly audit   'cli-spinners': [ '2.9.2' ],
+208 silly audit   'cli-width': [ '3.0.0' ],
+208 silly audit   cliui: [ '8.0.1', '7.0.4' ],
+208 silly audit   clone: [ '1.0.4' ],
+208 silly audit   'clone-deep': [ '4.0.1' ],
+208 silly audit   'color-convert': [ '2.0.1' ],
+208 silly audit   'color-name': [ '1.1.4' ],
+208 silly audit   'color-support': [ '1.1.3' ],
+208 silly audit   colorette: [ '2.0.20' ],
+208 silly audit   commander: [ '2.20.3', '4.1.1' ],
+208 silly audit   commondir: [ '1.0.1' ],
+208 silly audit   compressible: [ '2.0.18' ],
+208 silly audit   compression: [ '1.8.1' ],
+208 silly audit   'concat-map': [ '0.0.1' ],
+208 silly audit   connect: [ '3.7.0' ],
+208 silly audit   'connect-history-api-fallback': [ '2.0.0' ],
+208 silly audit   'console-control-strings': [ '1.1.0' ],
+208 silly audit   'content-disposition': [ '0.5.4' ],
+208 silly audit   'content-type': [ '1.0.5' ],
+208 silly audit   'convert-source-map': [ '1.9.0' ],
+208 silly audit   cookie: [ '0.7.2', '0.7.1' ],
+208 silly audit   'cookie-signature': [ '1.0.6' ],
+208 silly audit   'copy-anything': [ '2.0.6' ],
+208 silly audit   'copy-webpack-plugin': [ '11.0.0' ],
+208 silly audit   'glob-parent': [ '6.0.2', '5.1.2' ],
+208 silly audit   'core-js-compat': [ '3.46.0' ],
+208 silly audit   'core-util-is': [ '1.0.3' ],
+208 silly audit   cors: [ '2.8.5' ],
+208 silly audit   cosmiconfig: [ '7.1.0' ],
+208 silly audit   critters: [ '0.0.16' ],
+208 silly audit   'cross-spawn': [ '7.0.6' ],
+208 silly audit   'css-loader': [ '6.7.3' ],
+208 silly audit   'css-select': [ '4.3.0' ],
+208 silly audit   'css-what': [ '6.2.2' ],
+208 silly audit   cssesc: [ '3.0.0' ],
+208 silly audit   'custom-event': [ '1.0.1' ],
+208 silly audit   'date-format': [ '4.0.14' ],
+208 silly audit   'default-gateway': [ '6.0.3' ],
+208 silly audit   defaults: [ '1.0.4' ],
+208 silly audit   'define-lazy-prop': [ '2.0.0' ],
+208 silly audit   delegates: [ '1.0.0' ],
+208 silly audit   depd: [ '2.0.0', '1.1.2' ],
+208 silly audit   'dependency-graph': [ '0.11.0' ],
+208 silly audit   destroy: [ '1.2.0' ],
+208 silly audit   'detect-node': [ '2.1.0' ],
+208 silly audit   di: [ '0.0.1' ],
+208 silly audit   'dir-glob': [ '3.0.1' ],
+208 silly audit   'dns-packet': [ '5.6.1' ],
+208 silly audit   'dom-serialize': [ '2.2.1' ],
+208 silly audit   'dom-serializer': [ '1.4.1' ],
+208 silly audit   domelementtype: [ '2.3.0' ],
+208 silly audit   domhandler: [ '4.3.1' ],
+208 silly audit   domutils: [ '2.8.0' ],
+208 silly audit   'dunder-proto': [ '1.0.1' ],
+208 silly audit   eastasianwidth: [ '0.2.0' ],
+208 silly audit   'ee-first': [ '1.1.1' ],
+208 silly audit   'electron-to-chromium': [ '1.5.239' ],
+208 silly audit   'emojis-list': [ '3.0.0' ],
+208 silly audit   encodeurl: [ '1.0.2', '2.0.0' ],
+208 silly audit   encoding: [ '0.1.13' ],
+208 silly audit   'iconv-lite': [ '0.6.3', '0.4.24' ],
+208 silly audit   'engine.io': [ '6.6.4' ],
+208 silly audit   'engine.io-parser': [ '5.2.3' ],
+208 silly audit   'enhanced-resolve': [ '5.18.3' ],
+208 silly audit   ent: [ '2.2.2' ],
+208 silly audit   entities: [ '2.2.0', '4.5.0', '6.0.1' ],
+208 silly audit   'env-paths': [ '2.2.1' ],
+208 silly audit   'err-code': [ '2.0.3' ],
+208 silly audit   errno: [ '0.1.8' ],
+208 silly audit   'error-ex': [ '1.3.4' ],
+208 silly audit   'es-define-property': [ '1.0.1' ],
+208 silly audit   'es-errors': [ '1.3.0' ],
+208 silly audit   'es-module-lexer': [ '0.9.3' ],
+208 silly audit   'es-object-atoms': [ '1.1.1' ],
+208 silly audit   esbuild: [ '0.17.8' ],
+208 silly audit   'esbuild-wasm': [ '0.17.8' ],
+208 silly audit   escalade: [ '3.2.0' ],
+208 silly audit   'escape-html': [ '1.0.3' ],
+208 silly audit   'escape-string-regexp': [ '1.0.5' ],
+208 silly audit   'eslint-scope': [ '5.1.1' ],
+208 silly audit   esprima: [ '4.0.1' ],
+208 silly audit   esrecurse: [ '4.3.0' ],
+208 silly audit   estraverse: [ '5.3.0', '4.3.0' ],
+208 silly audit   esutils: [ '2.0.3' ],
+208 silly audit   etag: [ '1.8.1' ],
+208 silly audit   'eventemitter-asyncresource': [ '1.0.0' ],
+208 silly audit   eventemitter3: [ '4.0.7' ],
+208 silly audit   events: [ '3.3.0' ],
+208 silly audit   execa: [ '5.1.1' ],
+208 silly audit   'exponential-backoff': [ '3.1.3' ],
+208 silly audit   express: [ '4.21.2' ],
+208 silly audit   finalhandler: [ '1.3.1', '1.1.2' ],
+208 silly audit   statuses: [ '2.0.1', '1.5.0' ],
+208 silly audit   extend: [ '3.0.2' ],
+208 silly audit   'external-editor': [ '3.1.0' ],
+208 silly audit   'fast-deep-equal': [ '3.1.3' ],
+208 silly audit   'fast-glob': [ '3.3.3' ],
+208 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+208 silly audit   fastq: [ '1.19.1' ],
+208 silly audit   'faye-websocket': [ '0.11.4' ],
+208 silly audit   figures: [ '3.2.0' ],
+208 silly audit   'fill-range': [ '7.1.1' ],
+208 silly audit   'on-finished': [ '2.3.0', '2.4.1' ],
+208 silly audit   'find-cache-dir': [ '3.3.2' ],
+208 silly audit   'find-up': [ '4.1.0' ],
+208 silly audit   flatted: [ '3.3.3' ],
+208 silly audit   'follow-redirects': [ '1.15.11' ],
+208 silly audit   'foreground-child': [ '3.3.1' ],
+208 silly audit   'signal-exit': [ '4.1.0', '3.0.7' ],
+208 silly audit   forwarded: [ '0.2.0' ],
+208 silly audit   'fraction.js': [ '4.3.7' ],
+208 silly audit   fresh: [ '0.5.2' ],
+208 silly audit   'fs-extra': [ '8.1.0' ],
+208 silly audit   'fs-minipass': [ '3.0.3', '2.1.0' ],
+208 silly audit   'fs-monkey': [ '1.1.0' ],
+208 silly audit   'fs.realpath': [ '1.0.0' ],
+208 silly audit   fsevents: [ '2.3.3' ],
+208 silly audit   'function-bind': [ '1.1.2' ],
+208 silly audit   gauge: [ '4.0.4' ],
+208 silly audit   gensync: [ '1.0.0-beta.2' ],
+208 silly audit   'get-caller-file': [ '2.0.5' ],
+208 silly audit   'get-intrinsic': [ '1.3.0' ],
+208 silly audit   'get-package-type': [ '0.1.0' ],
+208 silly audit   'get-proto': [ '1.0.1' ],
+208 silly audit   'get-stream': [ '6.0.1' ],
+208 silly audit   glob: [ '8.1.0', '7.2.3', '10.4.5' ],
+208 silly audit   'glob-to-regexp': [ '0.4.1' ],
+208 silly audit   globby: [ '13.2.2' ],
+208 silly audit   gopd: [ '1.2.0' ],
+208 silly audit   'graceful-fs': [ '4.2.11' ],
+208 silly audit   'handle-thing': [ '2.0.1' ],
+208 silly audit   'has-flag': [ '4.0.0' ],
+208 silly audit   'has-symbols': [ '1.1.0' ],
+208 silly audit   'has-tostringtag': [ '1.0.2' ],
+208 silly audit   'has-unicode': [ '2.0.1' ],
+208 silly audit   hasown: [ '2.0.2' ],
+208 silly audit   'hdr-histogram-js': [ '2.0.3' ],
+208 silly audit   'hdr-histogram-percentiles-obj': [ '3.0.0' ],
+208 silly audit   'hosted-git-info': [ '6.1.3' ],
+208 silly audit   'hpack.js': [ '2.1.6' ],
+208 silly audit   'readable-stream': [ '2.3.8', '3.6.2' ],
+208 silly audit   'safe-buffer': [ '5.1.2', '5.2.1' ],
+208 silly audit   string_decoder: [ '1.1.1', '1.3.0' ],
+208 silly audit   'html-entities': [ '2.6.0' ],
+208 silly audit   'html-escaper': [ '2.0.2' ],
+208 silly audit   'http-cache-semantics': [ '4.2.0' ],
+208 silly audit   'http-deceiver': [ '1.2.7' ],
+208 silly audit   'http-errors': [ '2.0.0', '1.6.3' ],
+208 silly audit   'http-parser-js': [ '0.5.10' ],
+208 silly audit   'http-proxy': [ '1.18.1' ],
+208 silly audit   'http-proxy-agent': [ '5.0.0' ],
+208 silly audit   'http-proxy-middleware': [ '2.0.9' ],
+208 silly audit   'https-proxy-agent': [ '5.0.1' ],
+208 silly audit   'human-signals': [ '2.1.0' ],
+208 silly audit   'humanize-ms': [ '1.2.1' ],
+208 silly audit   'icss-utils': [ '5.1.0' ],
+208 silly audit   ieee754: [ '1.2.1' ],
+208 silly audit   ignore: [ '5.3.2' ],
+208 silly audit   'ignore-walk': [ '6.0.5' ],
+208 silly audit   'image-size': [ '0.5.5' ],
+208 silly audit   immutable: [ '4.3.7' ],
+208 silly audit   'import-fresh': [ '3.3.1' ],
+208 silly audit   'resolve-from': [ '4.0.0', '5.0.0' ],
+208 silly audit   imurmurhash: [ '0.1.4' ],
+208 silly audit   'indent-string': [ '4.0.0' ],
+208 silly audit   'infer-owner': [ '1.0.4' ],
+208 silly audit   inflight: [ '1.0.6' ],
+208 silly audit   inherits: [ '2.0.4', '2.0.3' ],
+208 silly audit   ini: [ '3.0.1' ],
+208 silly audit   inquirer: [ '8.2.4' ],
+208 silly audit   'ip-address': [ '10.0.1' ],
+208 silly audit   'ipaddr.js': [ '2.2.0', '1.9.1' ],
+208 silly audit   'is-arrayish': [ '0.2.1' ],
+208 silly audit   'is-binary-path': [ '2.1.0' ],
+208 silly audit   'is-core-module': [ '2.16.1' ],
+208 silly audit   'is-docker': [ '2.2.1' ],
+208 silly audit   'is-extglob': [ '2.1.1' ],
+208 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+208 silly audit   'is-glob': [ '4.0.3' ],
+208 silly audit   'is-interactive': [ '1.0.0' ],
+208 silly audit   'is-lambda': [ '1.0.1' ],
+208 silly audit   'is-number': [ '7.0.0' ],
+208 silly audit   'is-plain-obj': [ '3.0.0' ],
+208 silly audit   'is-plain-object': [ '2.0.4' ],
+208 silly audit   'is-regex': [ '1.2.1' ],
+208 silly audit   'is-stream': [ '2.0.1' ],
+208 silly audit   'is-unicode-supported': [ '0.1.0' ],
+208 silly audit   'is-what': [ '3.14.1' ],
+208 silly audit   'is-wsl': [ '2.2.0' ],
+208 silly audit   isarray: [ '1.0.0' ],
+208 silly audit   isbinaryfile: [ '4.0.10' ],
+208 silly audit   isexe: [ '2.0.0' ],
+208 silly audit   isobject: [ '3.0.1' ],
+208 silly audit   'istanbul-lib-coverage': [ '3.2.2' ],
+208 silly audit   'istanbul-lib-instrument': [ '5.2.1' ],
+208 silly audit   'istanbul-lib-report': [ '3.0.1' ],
+208 silly audit   'make-dir': [ '4.0.0', '2.1.0', '3.1.0' ],
+208 silly audit   'istanbul-lib-source-maps': [ '4.0.1' ],
+208 silly audit   'source-map': [ '0.6.1', '0.7.4' ],
+208 silly audit   'istanbul-reports': [ '3.2.0' ],
+208 silly audit   jackspeak: [ '3.4.3' ],
+208 silly audit   'jasmine-core': [ '4.5.0' ],
+208 silly audit   'jest-worker': [ '27.5.1' ],
+208 silly audit   'supports-color': [ '8.1.1', '7.2.0' ],
+208 silly audit   'js-tokens': [ '4.0.0' ],
+208 silly audit   'js-yaml': [ '3.14.1' ],
+208 silly audit   'json-parse-even-better-errors': [ '2.3.1', '3.0.2' ],
+208 silly audit   'json-schema-traverse': [ '1.0.0', '0.4.1' ],
+208 silly audit   json5: [ '2.2.3' ],
+208 silly audit   'jsonc-parser': [ '3.2.0' ],
+208 silly audit   jsonfile: [ '4.0.0' ],
+208 silly audit   jsonparse: [ '1.3.1' ],
+208 silly audit   karma: [ '6.4.4' ],
+208 silly audit   'karma-chrome-launcher': [ '3.1.1' ],
+208 silly audit   'karma-coverage': [ '2.2.1' ],
+208 silly audit   'karma-jasmine': [ '5.1.0' ],
+208 silly audit   'karma-jasmine-html-reporter': [ '2.0.0' ],
+208 silly audit   'karma-source-map-support': [ '1.4.0' ],
+208 silly audit   tmp: [ '0.2.5', '0.0.33' ],
+208 silly audit   yargs: [ '16.2.0', '17.6.2' ],
+208 silly audit   'yargs-parser': [ '20.2.9', '21.1.1' ],
+208 silly audit   'kind-of': [ '6.0.3' ],
+208 silly audit   klona: [ '2.0.6' ],
+208 silly audit   less: [ '4.1.3' ],
+208 silly audit   'less-loader': [ '11.1.0' ],
+208 silly audit   mime: [ '1.6.0', '2.6.0' ],
+208 silly audit   'license-webpack-plugin': [ '4.0.2' ],
+208 silly audit   'lines-and-columns': [ '1.2.4' ],
+208 silly audit   'loader-runner': [ '4.3.1' ],
+208 silly audit   'locate-path': [ '5.0.0' ],
+208 silly audit   lodash: [ '4.17.21' ],
+208 silly audit   'lodash.debounce': [ '4.0.8' ],
+208 silly audit   'log-symbols': [ '4.1.0' ],
+208 silly audit   log4js: [ '6.9.1' ],
+208 silly audit   ssri: [ '9.0.1', '10.0.6' ],
+208 silly audit   'unique-filename': [ '2.0.1', '3.0.0' ],
+208 silly audit   'unique-slug': [ '3.0.0', '4.0.0' ],
+208 silly audit   yallist: [ '4.0.0', '3.1.1' ],
+208 silly audit   'math-intrinsics': [ '1.1.0' ],
+208 silly audit   'media-typer': [ '0.3.0' ],
+208 silly audit   memfs: [ '3.5.3' ],
+208 silly audit   'merge-descriptors': [ '1.0.3' ],
+208 silly audit   'merge-stream': [ '2.0.0' ],
+208 silly audit   merge2: [ '1.4.1' ],
+208 silly audit   methods: [ '1.1.2' ],
+208 silly audit   micromatch: [ '4.0.8' ],
+208 silly audit   'mime-db': [ '1.52.0' ],
+208 silly audit   'mime-types': [ '2.1.35' ],
+208 silly audit   'mimic-fn': [ '2.1.0' ],
+208 silly audit   'mini-css-extract-plugin': [ '2.7.2' ],
+208 silly audit   'minimalistic-assert': [ '1.0.1' ],
+208 silly audit   minimist: [ '1.2.8' ],
+208 silly audit   'minipass-collect': [ '1.0.2' ],
+208 silly audit   'minipass-flush': [ '1.0.5' ],
+208 silly audit   'minipass-json-stream': [ '1.0.2' ],
+208 silly audit   'minipass-pipeline': [ '1.2.4' ],
+208 silly audit   'minipass-sized': [ '1.0.3' ],
+208 silly audit   minizlib: [ '2.1.2' ],
+208 silly audit   'multicast-dns': [ '7.2.5' ],
+208 silly audit   'mute-stream': [ '0.0.8' ],
+208 silly audit   nanoid: [ '3.3.11' ],
+208 silly audit   needle: [ '3.3.1' ],
+208 silly audit   'neo-async': [ '2.6.2' ],
+208 silly audit   'nice-napi': [ '1.0.2' ],
+208 silly audit   'node-addon-api': [ '3.2.1' ],
+208 silly audit   'node-forge': [ '1.3.1' ],
+208 silly audit   'node-gyp': [ '9.4.1' ],
+208 silly audit   'node-gyp-build': [ '4.8.4' ],
+208 silly audit   'node-releases': [ '2.0.26' ],
+208 silly audit   nopt: [ '6.0.0' ],
+208 silly audit   'normalize-package-data': [ '5.0.0' ],
+208 silly audit   'normalize-path': [ '3.0.0' ],
+208 silly audit   'normalize-range': [ '0.1.2' ],
+208 silly audit   'npm-bundled': [ '3.0.1' ],
+208 silly audit   'npm-install-checks': [ '6.3.0' ],
+208 silly audit   'npm-normalize-package-bin': [ '3.0.1' ],
+208 silly audit   'npm-package-arg': [ '10.1.0' ],
+208 silly audit   'npm-packlist': [ '7.0.4' ],
+208 silly audit   'npm-pick-manifest': [ '8.0.1' ],
+208 silly audit   'npm-registry-fetch': [ '14.0.5' ],
+208 silly audit   'npm-run-path': [ '4.0.1' ],
+208 silly audit   npmlog: [ '6.0.2' ],
+208 silly audit   'nth-check': [ '2.1.1' ],
+208 silly audit   'object-assign': [ '4.1.1' ],
+208 silly audit   'object-inspect': [ '1.13.4' ],
+208 silly audit   obuf: [ '1.1.2' ],
+208 silly audit   'on-headers': [ '1.1.0' ],
+208 silly audit   once: [ '1.4.0' ],
+208 silly audit   onetime: [ '5.1.2' ],
+208 silly audit   open: [ '8.4.1' ],
+208 silly audit   ora: [ '5.4.1' ],
+208 silly audit   'os-tmpdir': [ '1.0.2' ],
+208 silly audit   'p-limit': [ '2.3.0' ],
+208 silly audit   'p-locate': [ '4.1.0' ],
+208 silly audit   'p-map': [ '4.0.0' ],
+208 silly audit   'p-retry': [ '4.6.2' ],
+208 silly audit   retry: [ '0.13.1', '0.12.0' ],
+208 silly audit   'p-try': [ '2.2.0' ],
+208 silly audit   'package-json-from-dist': [ '1.0.1' ],
+208 silly audit   pacote: [ '15.1.0' ],
+208 silly audit   pako: [ '1.0.11' ],
+208 silly audit   'parent-module': [ '1.0.1' ],
+208 silly audit   'parse-json': [ '5.2.0' ],
+208 silly audit   'parse-node-version': [ '1.0.1' ],
+208 silly audit   parse5: [ '6.0.1', '7.3.0' ],
+208 silly audit   'parse5-html-rewriting-stream': [ '7.0.0' ],
+208 silly audit   'parse5-htmlparser2-tree-adapter': [ '6.0.1' ],
+208 silly audit   'parse5-sax-parser': [ '7.0.0' ],
+208 silly audit   parseurl: [ '1.3.3' ],
+208 silly audit   'path-exists': [ '4.0.0' ],
+208 silly audit   'path-is-absolute': [ '1.0.1' ],
+208 silly audit   'path-key': [ '3.1.1' ],
+208 silly audit   'path-parse': [ '1.0.7' ],
+208 silly audit   'path-scurry': [ '1.11.1' ],
+208 silly audit   'path-to-regexp': [ '0.1.12' ],
+208 silly audit   'path-type': [ '4.0.0' ],
+208 silly audit   picocolors: [ '1.1.1' ],
+208 silly audit   picomatch: [ '2.3.1' ],
+208 silly audit   pify: [ '4.0.1', '2.3.0' ],
+208 silly audit   piscina: [ '3.2.0' ],
+208 silly audit   'pkg-dir': [ '4.2.0' ],
+208 silly audit   'postcss-loader': [ '7.0.2' ],
+208 silly audit   'postcss-modules-extract-imports': [ '3.1.0' ],
+208 silly audit   'postcss-modules-local-by-default': [ '4.2.0' ],
+208 silly audit   'postcss-modules-scope': [ '3.2.1' ],
+208 silly audit   'postcss-modules-values': [ '4.0.0' ],
+208 silly audit   'postcss-selector-parser': [ '7.1.0', '6.1.2' ],
+208 silly audit   'postcss-value-parser': [ '4.2.0' ],
+208 silly audit   'pretty-bytes': [ '5.6.0' ],
+208 silly audit   'proc-log': [ '3.0.0' ],
+208 silly audit   'process-nextick-args': [ '2.0.1' ],
+208 silly audit   'promise-inflight': [ '1.0.1' ],
+208 silly audit   'promise-retry': [ '2.0.1' ],
+208 silly audit   'proxy-addr': [ '2.0.7' ],
+208 silly audit   prr: [ '1.0.1' ],
+208 silly audit   punycode: [ '1.4.1', '2.3.1' ],
+208 silly audit   qjobs: [ '1.2.0' ],
+208 silly audit   qs: [ '6.13.0' ],
+208 silly audit   'queue-microtask': [ '1.2.3' ],
+208 silly audit   randombytes: [ '2.1.0' ],
+208 silly audit   'range-parser': [ '1.2.1' ],
+208 silly audit   'raw-body': [ '2.5.2' ],
+208 silly audit   'read-package-json': [ '6.0.4' ],
+208 silly audit   'read-package-json-fast': [ '3.0.2' ],
+208 silly audit   readdirp: [ '3.6.0' ],
+208 silly audit   'reflect-metadata': [ '0.1.14' ],
+208 silly audit   regenerate: [ '1.4.2' ],
+208 silly audit   'regenerate-unicode-properties': [ '10.2.2' ],
+208 silly audit   'regenerator-runtime': [ '0.13.11' ],
+208 silly audit   'regex-parser': [ '2.3.1' ],
+208 silly audit   'regexpu-core': [ '6.4.0' ],
+208 silly audit   regjsgen: [ '0.8.0' ],
+208 silly audit   regjsparser: [ '0.13.0' ],
+208 silly audit   'require-directory': [ '2.1.1' ],
+208 silly audit   'require-from-string': [ '2.0.2' ],
+208 silly audit   'requires-port': [ '1.0.0' ],
+208 silly audit   resolve: [ '1.22.1', '1.22.11' ],
+208 silly audit   'resolve-url-loader': [ '5.0.0' ],
+208 silly audit   'restore-cursor': [ '3.1.0' ],
+208 silly audit   reusify: [ '1.1.0' ],
+208 silly audit   rfdc: [ '1.4.1' ],
+208 silly audit   rimraf: [ '3.0.2' ],
+208 silly audit   'run-async': [ '2.4.1' ],
+208 silly audit   'run-parallel': [ '1.2.0' ],
+208 silly audit   'safe-regex-test': [ '1.1.0' ],
+208 silly audit   'safer-buffer': [ '2.1.2' ],
+208 silly audit   sass: [ '1.58.1' ],
+208 silly audit   'sass-loader': [ '13.2.0' ],
+208 silly audit   sax: [ '1.4.1' ],
+208 silly audit   'schema-utils': [ '4.3.3', '3.3.0' ],
+208 silly audit   'select-hose': [ '2.0.0' ],
+208 silly audit   selfsigned: [ '2.4.1' ],
+208 silly audit   send: [ '0.19.0' ],
+208 silly audit   'serialize-javascript': [ '6.0.2' ],
+208 silly audit   'serve-index': [ '1.9.1' ],
+208 silly audit   setprototypeof: [ '1.1.0', '1.2.0' ],
+208 silly audit   'serve-static': [ '1.16.2' ],
+208 silly audit   'set-blocking': [ '2.0.0' ],
+208 silly audit   'shallow-clone': [ '3.0.1' ],
+208 silly audit   'shebang-command': [ '2.0.0' ],
+208 silly audit   'shebang-regex': [ '3.0.0' ],
+208 silly audit   'side-channel': [ '1.1.0' ],
+208 silly audit   'side-channel-list': [ '1.0.0' ],
+208 silly audit   'side-channel-map': [ '1.0.1' ],
+208 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+208 silly audit   sigstore: [ '1.9.0' ],
+208 silly audit   slash: [ '4.0.0' ],
+208 silly audit   'smart-buffer': [ '4.2.0' ],
+208 silly audit   'socket.io': [ '4.8.1' ],
+208 silly audit   'socket.io-adapter': [ '2.5.5' ],
+208 silly audit   'socket.io-parser': [ '4.2.4' ],
+208 silly audit   sockjs: [ '0.3.24' ],
+208 silly audit   socks: [ '2.8.7' ],
+208 silly audit   'socks-proxy-agent': [ '7.0.0' ],
+208 silly audit   'source-map-js': [ '1.2.1' ],
+208 silly audit   'source-map-loader': [ '4.0.1' ],
+208 silly audit   'source-map-support': [ '0.5.21' ],
+208 silly audit   'spdx-correct': [ '3.2.0' ],
+208 silly audit   'spdx-exceptions': [ '2.5.0' ],
+208 silly audit   'spdx-expression-parse': [ '3.0.1' ],
+208 silly audit   'spdx-license-ids': [ '3.0.22' ],
+208 silly audit   spdy: [ '4.0.2' ],
+208 silly audit   'spdy-transport': [ '3.0.0' ],
+208 silly audit   'sprintf-js': [ '1.0.3' ],
+208 silly audit   streamroller: [ '3.1.5' ],
+208 silly audit   'strip-final-newline': [ '2.0.0' ],
+208 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+208 silly audit   'symbol-observable': [ '4.0.0' ],
+208 silly audit   tapable: [ '2.3.0' ],
+208 silly audit   tar: [ '6.2.1' ],
+208 silly audit   terser: [ '5.16.3', '5.44.0' ],
+208 silly audit   'terser-webpack-plugin': [ '5.3.14' ],
+208 silly audit   'test-exclude': [ '6.0.0' ],
+208 silly audit   'text-table': [ '0.2.0' ],
+208 silly audit   through: [ '2.3.8' ],
+208 silly audit   thunky: [ '1.1.0' ],
+208 silly audit   'to-regex-range': [ '5.0.1' ],
+208 silly audit   toidentifier: [ '1.0.1' ],
+208 silly audit   'tree-kill': [ '1.2.2' ],
+208 silly audit   'tuf-js': [ '1.1.7' ],
+208 silly audit   'type-fest': [ '0.21.3' ],
+208 silly audit   'type-is': [ '1.6.18' ],
+208 silly audit   'typed-assert': [ '1.0.9' ],
+208 silly audit   typescript: [ '4.9.5' ],
+208 silly audit   'ua-parser-js': [ '0.7.41' ],
+208 silly audit   'undici-types': [ '7.16.0' ],
+208 silly audit   'unicode-canonical-property-names-ecmascript': [ '2.0.1' ],
+208 silly audit   'unicode-match-property-ecmascript': [ '2.0.0' ],
+208 silly audit   'unicode-match-property-value-ecmascript': [ '2.2.1' ],
+208 silly audit   'unicode-property-aliases-ecmascript': [ '2.2.0' ],
+208 silly audit   universalify: [ '0.1.2' ],
+208 silly audit   unpipe: [ '1.0.0' ],
+208 silly audit   'update-browserslist-db': [ '1.1.4' ],
+208 silly audit   'uri-js': [ '4.4.1' ],
+208 silly audit   'util-deprecate': [ '1.0.2' ],
+208 silly audit   'utils-merge': [ '1.0.1' ],
+208 silly audit   uuid: [ '8.3.2' ],
+208 silly audit   'validate-npm-package-license': [ '3.0.4' ],
+208 silly audit   'validate-npm-package-name': [ '5.0.1' ],
+208 silly audit   vary: [ '1.1.2' ],
+208 silly audit   'void-elements': [ '2.0.1' ],
+208 silly audit   watchpack: [ '2.4.4' ],
+208 silly audit   wbuf: [ '1.7.3' ],
+208 silly audit   wcwidth: [ '1.0.1' ],
+208 silly audit   webpack: [ '5.76.1' ],
+208 silly audit   'webpack-dev-middleware': [ '6.1.2', '5.3.4' ],
+208 silly audit   'webpack-dev-server': [ '4.11.1' ],
+208 silly audit   'webpack-merge': [ '5.8.0' ],
+208 silly audit   'webpack-sources': [ '3.3.3' ],
+208 silly audit   'webpack-subresource-integrity': [ '5.1.0' ],
+208 silly audit   'websocket-driver': [ '0.7.4' ],
+208 silly audit   'websocket-extensions': [ '0.1.4' ],
+208 silly audit   'wide-align': [ '1.1.5' ],
+208 silly audit   wildcard: [ '2.0.1' ],
+208 silly audit   wrappy: [ '1.0.2' ],
+208 silly audit   ws: [ '8.17.1' ],
+208 silly audit   y18n: [ '5.0.8' ],
+208 silly audit   yaml: [ '1.10.2', '2.8.1' ],
+208 silly audit   'zone.js': [ '0.12.0' ],
+208 silly audit   autoprefixer: [ '10.4.21', '10.4.13' ],
+208 silly audit   postcss: [ '8.5.6', '8.4.31' ],
+208 silly audit   tailwindcss: [ '3.4.18' ],
+208 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+208 silly audit   arg: [ '5.0.2' ],
+208 silly audit   didyoumean: [ '1.2.2' ],
+208 silly audit   dlv: [ '1.1.3' ],
+208 silly audit   jiti: [ '1.21.7' ],
+208 silly audit   lilconfig: [ '3.1.3' ],
+208 silly audit   'object-hash': [ '3.0.0' ],
+208 silly audit   'postcss-import': [ '15.1.0' ],
+208 silly audit   'postcss-js': [ '4.1.0' ],
+208 silly audit   'postcss-load-config': [ '6.0.1' ],
+208 silly audit   'postcss-nested': [ '6.2.0' ],
+208 silly audit   sucrase: [ '3.35.0' ],
+208 silly audit   'read-cache': [ '1.0.0' ],
+208 silly audit   'camelcase-css': [ '2.0.1' ],
+208 silly audit   mz: [ '2.7.0' ],
+208 silly audit   pirates: [ '4.0.7' ],
+208 silly audit   'ts-interface-checker': [ '0.1.13' ],
+208 silly audit   'any-promise': [ '1.3.0' ],
+208 silly audit   'thenify-all': [ '1.6.0' ],
+208 silly audit   thenify: [ '3.3.1' ]
+208 silly audit }
+209 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\nice-napi
+210 silly reify mark deleted [
+210 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\nice-napi'
+210 silly reify ]
+211 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\node-addon-api
+212 silly reify mark deleted [
+212 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\node-addon-api'
+212 silly reify ]
+213 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\node-gyp-build
+214 silly reify mark deleted [
+214 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\node-gyp-build',
+214 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\node-gyp-build',
+214 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\node-gyp-build.cmd',
+214 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\node-gyp-build.ps1',
+214 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\node-gyp-build-optional',
+214 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\node-gyp-build-optional.cmd',
+214 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\node-gyp-build-optional.ps1',
+214 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\node-gyp-build-test',
+214 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\node-gyp-build-test.cmd',
+214 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\.bin\\node-gyp-build-test.ps1'
+214 silly reify ]
+215 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\fsevents
+216 silly reify mark deleted [
+216 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\fsevents'
+216 silly reify ]
+217 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\win32-ia32
+218 silly reify mark deleted [
+218 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\win32-ia32'
+218 silly reify ]
+219 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\win32-arm64
+220 silly reify mark deleted [
+220 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\win32-arm64'
+220 silly reify ]
+221 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\sunos-x64
+222 silly reify mark deleted [
+222 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\sunos-x64'
+222 silly reify ]
+223 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\openbsd-x64
+224 silly reify mark deleted [
+224 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\openbsd-x64'
+224 silly reify ]
+225 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\netbsd-x64
+226 silly reify mark deleted [
+226 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\netbsd-x64'
+226 silly reify ]
+227 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\linux-x64
+228 silly reify mark deleted [
+228 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\linux-x64'
+228 silly reify ]
+229 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\linux-s390x
+230 silly reify mark deleted [
+230 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\linux-s390x'
+230 silly reify ]
+231 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\linux-riscv64
+232 silly reify mark deleted [
+232 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\linux-riscv64'
+232 silly reify ]
+233 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\linux-ppc64
+234 silly reify mark deleted [
+234 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\linux-ppc64'
+234 silly reify ]
+235 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\linux-mips64el
+236 silly reify mark deleted [
+236 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\linux-mips64el'
+236 silly reify ]
+237 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\linux-loong64
+238 silly reify mark deleted [
+238 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\linux-loong64'
+238 silly reify ]
+239 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\linux-ia32
+240 silly reify mark deleted [
+240 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\linux-ia32'
+240 silly reify ]
+241 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\linux-arm64
+242 silly reify mark deleted [
+242 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\linux-arm64'
+242 silly reify ]
+243 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\linux-arm
+244 silly reify mark deleted [
+244 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\linux-arm'
+244 silly reify ]
+245 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\freebsd-x64
+246 silly reify mark deleted [
+246 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\freebsd-x64'
+246 silly reify ]
+247 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\freebsd-arm64
+248 silly reify mark deleted [
+248 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\freebsd-arm64'
+248 silly reify ]
+249 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\darwin-x64
+250 silly reify mark deleted [
+250 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\darwin-x64'
+250 silly reify ]
+251 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\darwin-arm64
+252 silly reify mark deleted [
+252 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\darwin-arm64'
+252 silly reify ]
+253 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\android-x64
+254 silly reify mark deleted [
+254 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\android-x64'
+254 silly reify ]
+255 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\android-arm64
+256 silly reify mark deleted [
+256 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\android-arm64'
+256 silly reify ]
+257 verbose reify failed optional dependency D:\StudyProjects\AngularProjects\dailyword\node_modules\@esbuild\android-arm
+258 silly reify mark deleted [
+258 silly reify   'D:\\StudyProjects\\AngularProjects\\dailyword\\node_modules\\@esbuild\\android-arm'
+258 silly reify ]
+259 timing reifyNode:node_modules/nice-napi Completed in 10ms
+260 timing reifyNode:node_modules/fsevents Completed in 10ms
+261 timing reifyNode:node_modules/@esbuild/win32-ia32 Completed in 10ms
+262 timing reifyNode:node_modules/@esbuild/win32-arm64 Completed in 10ms
+263 timing reifyNode:node_modules/@esbuild/sunos-x64 Completed in 11ms
+264 timing reifyNode:node_modules/@esbuild/openbsd-x64 Completed in 11ms
+265 timing reifyNode:node_modules/@esbuild/netbsd-x64 Completed in 11ms
+266 timing reifyNode:node_modules/@esbuild/linux-x64 Completed in 11ms
+267 timing reifyNode:node_modules/@esbuild/linux-s390x Completed in 11ms
+268 timing reifyNode:node_modules/@esbuild/linux-riscv64 Completed in 11ms
+269 timing reifyNode:node_modules/@esbuild/linux-ppc64 Completed in 10ms
+270 timing reifyNode:node_modules/@esbuild/linux-mips64el Completed in 10ms
+271 timing reifyNode:node_modules/@esbuild/linux-loong64 Completed in 10ms
+272 timing reifyNode:node_modules/@esbuild/linux-ia32 Completed in 10ms
+273 timing reifyNode:node_modules/@esbuild/linux-arm64 Completed in 10ms
+274 timing reifyNode:node_modules/@esbuild/linux-arm Completed in 10ms
+275 timing reifyNode:node_modules/@esbuild/freebsd-x64 Completed in 10ms
+276 timing reifyNode:node_modules/@esbuild/freebsd-arm64 Completed in 10ms
+277 timing reifyNode:node_modules/@esbuild/darwin-x64 Completed in 10ms
+278 timing reifyNode:node_modules/@esbuild/darwin-arm64 Completed in 10ms
+279 timing reifyNode:node_modules/@esbuild/android-x64 Completed in 10ms
+280 timing reifyNode:node_modules/@esbuild/android-arm64 Completed in 10ms
+281 timing reifyNode:node_modules/@esbuild/android-arm Completed in 10ms
+282 silly tarball no local data for thenify-all@https://registry.npmjs.org/thenify-all/-/thenify-all-1.6.0.tgz. Extracting by manifest.
+283 silly tarball no local data for thenify@https://registry.npmjs.org/thenify/-/thenify-3.3.1.tgz. Extracting by manifest.
+284 silly tarball no local data for any-promise@https://registry.npmjs.org/any-promise/-/any-promise-1.3.0.tgz. Extracting by manifest.
+285 silly tarball no local data for pirates@https://registry.npmjs.org/pirates/-/pirates-4.0.7.tgz. Extracting by manifest.
+286 silly tarball no local data for ts-interface-checker@https://registry.npmjs.org/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz. Extracting by manifest.
+287 silly tarball no local data for read-cache@https://registry.npmjs.org/read-cache/-/read-cache-1.0.0.tgz. Extracting by manifest.
+288 silly tarball no local data for sucrase@https://registry.npmjs.org/sucrase/-/sucrase-3.35.0.tgz. Extracting by manifest.
+289 silly tarball no local data for mz@https://registry.npmjs.org/mz/-/mz-2.7.0.tgz. Extracting by manifest.
+290 silly tarball no local data for postcss-nested@https://registry.npmjs.org/postcss-nested/-/postcss-nested-6.2.0.tgz. Extracting by manifest.
+291 silly tarball no local data for postcss-js@https://registry.npmjs.org/postcss-js/-/postcss-js-4.1.0.tgz. Extracting by manifest.
+292 silly tarball no local data for lilconfig@https://registry.npmjs.org/lilconfig/-/lilconfig-3.1.3.tgz. Extracting by manifest.
+293 silly tarball no local data for postcss-import@https://registry.npmjs.org/postcss-import/-/postcss-import-15.1.0.tgz. Extracting by manifest.
+294 silly tarball no local data for @alloc/quick-lru@https://registry.npmjs.org/@alloc/quick-lru/-/quick-lru-5.2.0.tgz. Extracting by manifest.
+295 silly tarball no local data for object-hash@https://registry.npmjs.org/object-hash/-/object-hash-3.0.0.tgz. Extracting by manifest.
+296 silly tarball no local data for dlv@https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz. Extracting by manifest.
+297 silly tarball no local data for camelcase-css@https://registry.npmjs.org/camelcase-css/-/camelcase-css-2.0.1.tgz. Extracting by manifest.
+298 silly tarball no local data for didyoumean@https://registry.npmjs.org/didyoumean/-/didyoumean-1.2.2.tgz. Extracting by manifest.
+299 silly tarball no local data for jiti@https://registry.npmjs.org/jiti/-/jiti-1.21.7.tgz. Extracting by manifest.
+300 silly tarball no local data for arg@https://registry.npmjs.org/arg/-/arg-5.0.2.tgz. Extracting by manifest.
+301 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz. Extracting by manifest.
+302 silly tarball no local data for tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-3.4.18.tgz. Extracting by manifest.
+303 silly tarball no local data for resolve@https://registry.npmjs.org/resolve/-/resolve-1.22.11.tgz. Extracting by manifest.
+304 silly tarball no local data for pify@https://registry.npmjs.org/pify/-/pify-2.3.0.tgz. Extracting by manifest.
+305 silly tarball no local data for autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.21.tgz. Extracting by manifest.
+306 silly tarball no local data for postcss-selector-parser@https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-6.1.2.tgz. Extracting by manifest.
+307 silly tarball no local data for commander@https://registry.npmjs.org/commander/-/commander-4.1.1.tgz. Extracting by manifest.
+308 silly tarball no local data for yaml@https://registry.npmjs.org/yaml/-/yaml-2.8.1.tgz. Extracting by manifest.
+309 silly tarball no local data for postcss-selector-parser@https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-6.1.2.tgz. Extracting by manifest.
+310 silly tarball no local data for postcss-load-config@https://registry.npmjs.org/postcss-load-config/-/postcss-load-config-6.0.1.tgz. Extracting by manifest.
+311 silly tarball no local data for chokidar@https://registry.npmjs.org/chokidar/-/chokidar-3.6.0.tgz. Extracting by manifest.
+312 timing reifyNode:node_modules/tailwindcss/node_modules/glob-parent Completed in 115ms
+313 timing reifyNode:node_modules/tailwindcss/node_modules/chokidar/node_modules/glob-parent Completed in 117ms
+314 timing reifyNode:node_modules/node-gyp-build Completed in 264ms
+315 timing reifyNode:node_modules/autoprefixer/node_modules/browserslist Completed in 270ms
+316 timing reifyNode:node_modules/sucrase/node_modules/minipass Completed in 296ms
+317 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 305ms
+318 timing auditReport:getReport Completed in 312ms
+319 silly audit report {
+319 silly audit report   '@babel/runtime': [
+319 silly audit report     {
+319 silly audit report       id: 1104000,
+319 silly audit report       url: 'https://github.com/advisories/GHSA-968p-4wvh-cqc8',
+319 silly audit report       title: 'Babel has inefficient RegExp complexity in generated code with .replace when transpiling named capturing groups',
+319 silly audit report       severity: 'moderate',
+319 silly audit report       vulnerable_versions: '<7.26.10',
+319 silly audit report       cwe: [Array],
+319 silly audit report       cvss: [Object]
+319 silly audit report     }
+319 silly audit report   ],
+319 silly audit report   esbuild: [
+319 silly audit report     {
+319 silly audit report       id: 1102341,
+319 silly audit report       url: 'https://github.com/advisories/GHSA-67mh-4wv8-2f99',
+319 silly audit report       title: 'esbuild enables any website to send any requests to the development server and read the response',
+319 silly audit report       severity: 'moderate',
+319 silly audit report       vulnerable_versions: '<=0.24.2',
+319 silly audit report       cwe: [Array],
+319 silly audit report       cvss: [Object]
+319 silly audit report     }
+319 silly audit report   ],
+319 silly audit report   tmp: [
+319 silly audit report     {
+319 silly audit report       id: 1106849,
+319 silly audit report       url: 'https://github.com/advisories/GHSA-52f5-9888-hmc6',
+319 silly audit report       title: 'tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter',
+319 silly audit report       severity: 'low',
+319 silly audit report       vulnerable_versions: '<=0.2.3',
+319 silly audit report       cwe: [Array],
+319 silly audit report       cvss: [Object]
+319 silly audit report     }
+319 silly audit report   ],
+319 silly audit report   webpack: [
+319 silly audit report     {
+319 silly audit report       id: 1099351,
+319 silly audit report       url: 'https://github.com/advisories/GHSA-4vvj-4cpr-p986',
+319 silly audit report       title: "Webpack's AutoPublicPathRuntimeModule has a DOM Clobbering Gadget that leads to XSS",
+319 silly audit report       severity: 'moderate',
+319 silly audit report       vulnerable_versions: '>=5.0.0-alpha.0 <5.94.0',
+319 silly audit report       cwe: [Array],
+319 silly audit report       cvss: [Object]
+319 silly audit report     }
+319 silly audit report   ],
+319 silly audit report   'webpack-dev-server': [
+319 silly audit report     {
+319 silly audit report       id: 1108429,
+319 silly audit report       url: 'https://github.com/advisories/GHSA-9jgg-88mc-972h',
+319 silly audit report       title: "webpack-dev-server users' source code may be stolen when they access a malicious web site with non-Chromium based browser",
+319 silly audit report       severity: 'moderate',
+319 silly audit report       vulnerable_versions: '<=5.2.0',
+319 silly audit report       cwe: [Array],
+319 silly audit report       cvss: [Object]
+319 silly audit report     },
+319 silly audit report     {
+319 silly audit report       id: 1108430,
+319 silly audit report       url: 'https://github.com/advisories/GHSA-4v9v-hfq4-rm2v',
+319 silly audit report       title: "webpack-dev-server users' source code may be stolen when they access a malicious web site",
+319 silly audit report       severity: 'moderate',
+319 silly audit report       vulnerable_versions: '<=5.2.0',
+319 silly audit report       cwe: [Array],
+319 silly audit report       cvss: [Object]
+319 silly audit report     }
+319 silly audit report   ]
+319 silly audit report }
+320 timing metavuln:cache:get:security-advisory:esbuild:jKdCIzePj7J1488qgRXvF8Srh9wutSuR1exB8YooNX62hT+qhtrUXYbArLNoIhgwbaCqKpmduh18syZU7BR9SA== Completed in 14ms
+321 timing metavuln:cache:get:security-advisory:webpack-dev-server:S4msAa42CSbP9G3yL/dwvZZ5cPcCL+QRxuEMItM2gN7hKlpH81WqAk7hl/RHHoEX/iKthZKYMNZMh67r9HW4dQ== Completed in 13ms
+322 timing metavuln:cache:get:security-advisory:tmp:fpBixizcohWwojZFo9EWEYZSIhFCM4joyV1MPClV97CrZE63OJ3WBMmq1JhzJmNHXu/fbph7gNwO1tKZtTZYLA== Completed in 14ms
+323 timing metavuln:cache:get:security-advisory:@babel/runtime:xDaNmlS3J8LRk7IfDb7e9Gp3gcy/xDr1QZXCKC997SMkqKVemm2guY9vQpRI6omD11L5cfCI+STpoAdxUgnVsA== Completed in 17ms
+324 timing metavuln:cache:get:security-advisory:webpack-dev-server:yP0eofjyCSGBGig9V2ksikLHanf9FiRj/y6qukhBHpjfeatUFYRDDW6sV3UtsjRX4tLaTQqPo8iSnKeg90n2UA== Completed in 13ms
+325 timing metavuln:cache:get:security-advisory:webpack:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 14ms
+326 http fetch GET 200 https://registry.npmjs.org/thenify/-/thenify-3.3.1.tgz 300ms (cache miss)
+327 timing reifyNode:node_modules/node-addon-api Completed in 329ms
+328 timing reifyNode:node_modules/thenify Completed in 334ms
+329 timing reifyNode:node_modules/sucrase/node_modules/@jridgewell/gen-mapping Completed in 346ms
+330 timing reifyNode:node_modules/@angular-devkit/build-angular/node_modules/postcss Completed in 380ms
+331 timing reifyNode:node_modules/sucrase/node_modules/minimatch Completed in 392ms
+332 http fetch GET 200 https://registry.npmjs.org/read-cache/-/read-cache-1.0.0.tgz 375ms (cache miss)
+333 timing reifyNode:node_modules/read-cache Completed in 413ms
+334 http fetch GET 200 https://registry.npmjs.org/postcss-js/-/postcss-js-4.1.0.tgz 386ms (cache miss)
+335 timing reifyNode:node_modules/postcss-js Completed in 423ms
+336 http fetch GET 200 https://registry.npmjs.org/thenify-all/-/thenify-all-1.6.0.tgz 395ms (cache miss)
+337 timing reifyNode:node_modules/thenify-all Completed in 428ms
+338 timing reifyNode:node_modules/sucrase/node_modules/glob Completed in 428ms
+339 timing reifyNode:node_modules/@angular-devkit/build-angular/node_modules/autoprefixer Completed in 442ms
+340 http fetch GET 200 https://registry.npmjs.org/pirates/-/pirates-4.0.7.tgz 483ms (cache miss)
+341 timing reifyNode:node_modules/pirates Completed in 516ms
+342 http fetch GET 200 https://registry.npmjs.org/postcss-nested/-/postcss-nested-6.2.0.tgz 482ms (cache miss)
+343 timing reifyNode:node_modules/postcss-nested Completed in 517ms
+344 http fetch GET 200 https://registry.npmjs.org/mz/-/mz-2.7.0.tgz 497ms (cache miss)
+345 timing reifyNode:node_modules/mz Completed in 532ms
+346 http fetch GET 200 https://registry.npmjs.org/any-promise/-/any-promise-1.3.0.tgz 520ms (cache miss)
+347 timing reifyNode:node_modules/any-promise Completed in 553ms
+348 http fetch GET 200 https://registry.npmjs.org/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz 574ms (cache miss)
+349 timing reifyNode:node_modules/ts-interface-checker Completed in 608ms
+350 http fetch GET 200 https://registry.npmjs.org/@alloc/quick-lru/-/quick-lru-5.2.0.tgz 588ms (cache miss)
+351 http fetch GET 200 https://registry.npmjs.org/object-hash/-/object-hash-3.0.0.tgz 588ms (cache miss)
+352 timing reifyNode:node_modules/@alloc/quick-lru Completed in 626ms
+353 http fetch GET 200 https://registry.npmjs.org/lilconfig/-/lilconfig-3.1.3.tgz 591ms (cache miss)
+354 timing reifyNode:node_modules/object-hash Completed in 626ms
+355 timing reifyNode:node_modules/lilconfig Completed in 627ms
+356 http fetch GET 200 https://registry.npmjs.org/postcss-import/-/postcss-import-15.1.0.tgz 599ms (cache miss)
+357 timing reifyNode:node_modules/postcss-import Completed in 636ms
+358 http fetch GET 200 https://registry.npmjs.org/camelcase-css/-/camelcase-css-2.0.1.tgz 673ms (cache miss)
+359 timing reifyNode:node_modules/camelcase-css Completed in 714ms
+360 http fetch GET 200 https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz 679ms (cache miss)
+361 timing reifyNode:node_modules/dlv Completed in 717ms
+362 http fetch GET 200 https://registry.npmjs.org/didyoumean/-/didyoumean-1.2.2.tgz 1087ms (cache miss)
+363 http fetch GET 200 https://registry.npmjs.org/arg/-/arg-5.0.2.tgz 1086ms (cache miss)
+364 timing reifyNode:node_modules/didyoumean Completed in 1126ms
+365 timing reifyNode:node_modules/arg Completed in 1127ms
+366 http fetch GET 200 https://registry.npmjs.org/pify/-/pify-2.3.0.tgz 1466ms (cache miss)
+367 timing reifyNode:node_modules/read-cache/node_modules/pify Completed in 1509ms
+368 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz 1475ms (cache miss)
+369 timing reifyNode:node_modules/postcss Completed in 1513ms
+370 http fetch GET 200 https://registry.npmjs.org/resolve/-/resolve-1.22.11.tgz 1508ms (cache miss)
+371 timing reifyNode:node_modules/tailwindcss/node_modules/resolve Completed in 1549ms
+372 http fetch GET 200 https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.21.tgz 1584ms (cache miss)
+373 timing reifyNode:node_modules/autoprefixer Completed in 1624ms
+374 http fetch GET 200 https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-6.1.2.tgz 1608ms (cache miss)
+375 timing reifyNode:node_modules/postcss-nested/node_modules/postcss-selector-parser Completed in 1652ms
+376 http fetch GET 200 https://registry.npmjs.org/commander/-/commander-4.1.1.tgz 1771ms (cache miss)
+377 timing reifyNode:node_modules/sucrase/node_modules/commander Completed in 1815ms
+378 http fetch GET 200 https://registry.npmjs.org/sucrase/-/sucrase-3.35.0.tgz 1858ms (cache miss)
+379 timing reifyNode:node_modules/sucrase Completed in 1892ms
+380 http fetch GET 200 https://registry.npmjs.org/postcss-load-config/-/postcss-load-config-6.0.1.tgz 1873ms (cache miss)
+381 timing reifyNode:node_modules/tailwindcss/node_modules/postcss-load-config Completed in 1918ms
+382 http fetch GET 200 https://registry.npmjs.org/chokidar/-/chokidar-3.6.0.tgz 1877ms (cache miss)
+383 timing reifyNode:node_modules/tailwindcss/node_modules/chokidar Completed in 1923ms
+384 http fetch GET 200 https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-6.1.2.tgz 1974ms (cache miss)
+385 timing reifyNode:node_modules/tailwindcss/node_modules/postcss-selector-parser Completed in 2018ms
+386 http fetch GET 200 https://registry.npmjs.org/esbuild 2217ms (cache revalidated)
+387 timing metavuln:packument:esbuild Completed in 2220ms
+388 timing metavuln:load:security-advisory:esbuild:1102341 Completed in 2ms
+389 timing metavuln:calculate:security-advisory:esbuild:1102341 Completed in 2223ms
+390 http fetch GET 200 https://registry.npmjs.org/tmp 3100ms (cache revalidated)
+391 timing metavuln:packument:tmp Completed in 3101ms
+392 timing metavuln:load:security-advisory:tmp:1106849 Completed in 1ms
+393 timing metavuln:calculate:security-advisory:tmp:1106849 Completed in 3102ms
+394 http fetch GET 200 https://registry.npmjs.org/webpack-dev-server 3101ms (cache revalidated)
+395 timing metavuln:packument:webpack-dev-server Completed in 3106ms
+396 timing metavuln:load:security-advisory:webpack-dev-server:1108429 Completed in 1ms
+397 timing metavuln:calculate:security-advisory:webpack-dev-server:1108429 Completed in 3107ms
+398 timing metavuln:load:security-advisory:webpack-dev-server:1108430 Completed in 1ms
+399 timing metavuln:calculate:security-advisory:webpack-dev-server:1108430 Completed in 3107ms
+400 http fetch GET 200 https://registry.npmjs.org/webpack 3111ms (cache revalidated)
+401 timing metavuln:packument:webpack Completed in 3124ms
+402 timing metavuln:load:security-advisory:webpack:1099351 Completed in 2ms
+403 timing metavuln:calculate:security-advisory:webpack:1099351 Completed in 3127ms
+404 http fetch GET 200 https://registry.npmjs.org/yaml/-/yaml-2.8.1.tgz 3943ms (cache miss)
+405 timing reifyNode:node_modules/tailwindcss/node_modules/yaml Completed in 3988ms
+406 http fetch GET 200 https://registry.npmjs.org/@babel%2fruntime 4014ms (cache updated)
+407 timing metavuln:packument:@babel/runtime Completed in 4015ms
+408 timing metavuln:load:security-advisory:@babel/runtime:1104000 Completed in 2ms
+409 timing metavuln:cache:put:security-advisory:@babel/runtime:xDaNmlS3J8LRk7IfDb7e9Gp3gcy/xDr1QZXCKC997SMkqKVemm2guY9vQpRI6omD11L5cfCI+STpoAdxUgnVsA== Completed in 6ms
+410 timing metavuln:calculate:security-advisory:@babel/runtime:1104000 Completed in 4025ms
+411 timing metavuln:cache:get:security-advisory:@angular-devkit/build-angular:cyPg7+KUvEKcxw/9EUrzMN+qvKvSSPZkfTGhiauQicjrl/yU3niB/vgGM6fw/Lz4UU1GZDvxaSHHEz9m2fOSZw== Completed in 4ms
+412 http fetch GET 200 https://registry.npmjs.org/jiti/-/jiti-1.21.7.tgz 5678ms (cache miss)
+413 timing reifyNode:node_modules/jiti Completed in 5717ms
+414 http fetch GET 200 https://registry.npmjs.org/tailwindcss/-/tailwindcss-3.4.18.tgz 6287ms (cache miss)
+415 timing reifyNode:node_modules/tailwindcss Completed in 6328ms
+416 timing reify:unpack Completed in 6331ms
+417 timing reify:unretire Completed in 1ms
+418 timing build:queue Completed in 2ms
+419 timing build:link:node_modules/@angular-devkit/build-angular/node_modules/autoprefixer Completed in 21ms
+420 timing build:link:node_modules/tailwindcss/node_modules/resolve Completed in 21ms
+421 timing build:link:node_modules/sucrase/node_modules/glob Completed in 22ms
+422 timing build:link:node_modules/autoprefixer/node_modules/browserslist Completed in 22ms
+423 timing build:link:node_modules/sucrase Completed in 23ms
+424 timing build:link:node_modules/jiti Completed in 23ms
+425 timing build:link:node_modules/autoprefixer Completed in 23ms
+426 timing build:link:node_modules/tailwindcss/node_modules/yaml Completed in 22ms
+427 timing build:link:node_modules/tailwindcss Completed in 23ms
+428 timing build:link Completed in 23ms
+429 timing build:deps Completed in 26ms
+430 timing build Completed in 26ms
+431 timing reify:build Completed in 26ms
+432 timing reify:trash Completed in 53ms
+433 timing reify:save Completed in 302ms
+434 http fetch GET 200 https://registry.npmjs.org/@angular-devkit%2fbuild-angular 2677ms (cache updated)
+435 timing metavuln:packument:@angular-devkit/build-angular Completed in 2695ms
+436 timing metavuln:load:security-advisory:@angular-devkit/build-angular:xDaNmlS3J8LRk7IfDb7e9Gp3gcy/xDr1QZXCKC997SMkqKVemm2guY9vQpRI6omD11L5cfCI+STpoAdxUgnVsA== Completed in 44ms
+437 timing metavuln:cache:put:security-advisory:@angular-devkit/build-angular:cyPg7+KUvEKcxw/9EUrzMN+qvKvSSPZkfTGhiauQicjrl/yU3niB/vgGM6fw/Lz4UU1GZDvxaSHHEz9m2fOSZw== Completed in 8ms
+438 timing metavuln:calculate:security-advisory:@angular-devkit/build-angular:xDaNmlS3J8LRk7IfDb7e9Gp3gcy/xDr1QZXCKC997SMkqKVemm2guY9vQpRI6omD11L5cfCI+STpoAdxUgnVsA== Completed in 2747ms
+439 timing metavuln:cache:get:security-advisory:@angular-devkit/build-angular:0OP8waIJkjFh5xXk9xJ+YUY2h4ZyknB4vpyp1f25mfhMPvk3PYd1iQhh7AvQ0JDZL5BzSDK00eMB3xs5mUCvFQ== Completed in 1ms
+440 timing metavuln:load:security-advisory:@angular-devkit/build-angular:jKdCIzePj7J1488qgRXvF8Srh9wutSuR1exB8YooNX62hT+qhtrUXYbArLNoIhgwbaCqKpmduh18syZU7BR9SA== Completed in 10ms
+441 timing metavuln:cache:put:security-advisory:@angular-devkit/build-angular:0OP8waIJkjFh5xXk9xJ+YUY2h4ZyknB4vpyp1f25mfhMPvk3PYd1iQhh7AvQ0JDZL5BzSDK00eMB3xs5mUCvFQ== Completed in 6ms
+442 timing metavuln:calculate:security-advisory:@angular-devkit/build-angular:jKdCIzePj7J1488qgRXvF8Srh9wutSuR1exB8YooNX62hT+qhtrUXYbArLNoIhgwbaCqKpmduh18syZU7BR9SA== Completed in 18ms
+443 timing metavuln:cache:get:security-advisory:external-editor:3dLd0SLGtcC3zvEAPCKek23a8teY73ESkLf96nh6CqjtUypXJd6eyogR6kXHSQm3V3E5T42WVW/8vvivpruUhA== Completed in 3ms
+444 http fetch GET 200 https://registry.npmjs.org/external-editor 221ms (cache revalidated)
+445 timing metavuln:packument:external-editor Completed in 222ms
+446 timing metavuln:load:security-advisory:external-editor:fpBixizcohWwojZFo9EWEYZSIhFCM4joyV1MPClV97CrZE63OJ3WBMmq1JhzJmNHXu/fbph7gNwO1tKZtTZYLA== Completed in 1ms
+447 timing metavuln:calculate:security-advisory:external-editor:fpBixizcohWwojZFo9EWEYZSIhFCM4joyV1MPClV97CrZE63OJ3WBMmq1JhzJmNHXu/fbph7gNwO1tKZtTZYLA== Completed in 223ms
+448 timing metavuln:cache:get:security-advisory:@angular-devkit/build-webpack:HENNI+5CER+ywP8hHbrSeN2laVIEi5bXqFGVK+8CFDx0MJO06o+QM/zgtbOUSRKHU2y2pl1jt0Q3JCntSQ1k2g== Completed in 26ms
+449 timing metavuln:cache:get:security-advisory:less-loader:b+Cs3rq4hr79TPZNV/PzYRixqeRm2fvP/sOSICkkTKF3M4rM4V+CZZSGE9bu6C4E8gavXNQBD/tAxAXNs8zsQg== Completed in 24ms
+450 timing metavuln:cache:get:security-advisory:@ngtools/webpack:09JbyjsRReW392usE/ACbNETYJnlIQxfv7tJ1l8wLs8LOPnjtSdM3rN73YWGWZqYeDTivJHYQy3Q2Q4+Gjv1EQ== Completed in 26ms
+451 timing metavuln:cache:get:security-advisory:source-map-loader:MBjh7270E8XWG2K9Aa+ff7lgFM3x2o+/vDhqKKMCQJm6DT89lRVQn5GTiMiiY12JAr1oObYjYeUdSPyQ3VxehA== Completed in 22ms
+452 timing metavuln:cache:get:security-advisory:copy-webpack-plugin:g9S6LqYrFopVzzVB/8aE07gYc+HDLv5oojj63/05GPHuI/ia04azPMhrWBLLqEH3PYG8UnbM8JBGy12K9K1YOA== Completed in 26ms
+453 timing metavuln:cache:get:security-advisory:css-loader:d7bZTMqCZOXmD1W7nHTq3L2+DZuzg95msmts27ook7t6svNtePjpGAjZZiNp+0sHWs5uA6xv44CunDLEHlIk0w== Completed in 26ms
+454 timing metavuln:cache:get:security-advisory:mini-css-extract-plugin:qBcKJDQ6I9WcL9x4QmXgXA9U6CIfPDnuthkNRtcf3B2pv5YiMKTXTX5aZ9OD2ix7+iV5j+3pFfebCDMJ/bVIew== Completed in 25ms
+455 timing metavuln:cache:get:security-advisory:@angular-devkit/build-angular:X3HcCCr4yFYEvHcJ8nf2RdT5SKk9//l47PH9SdN0oCM4z8EmL/6Y1oNe0S7B48btnFr0wGF5iE6b3hKPXFDuaw== Completed in 28ms
+456 timing metavuln:load:security-advisory:@angular-devkit/build-angular:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 17ms
+457 timing metavuln:cache:get:security-advisory:postcss-loader:l2UEbur5aGTOn4KiXh6IfZWvCnpyegaFM3eMuEu58AL2A9eX2EUIiCjYTlQp4u0p24ddm4wCjCnyKpmi0phuXw== Completed in 42ms
+458 timing metavuln:cache:get:security-advisory:webpack-dev-middleware:7J4EEarWYa+ICI8fbjBvISlQMeujWkfWLDpqjUND08jAqSNpoUX3l+EYniBQBU6YiRLw/26LoMmJPQONbvmODA== Completed in 40ms
+459 timing metavuln:cache:get:security-advisory:sass-loader:WE/OIHIdT2S8m85eEH06Rucz5pDn2BeE57RZu81J++ErEaoQetNe6GGsB9YXefum9UMiyIpElwyBowuKT8OrhA== Completed in 42ms
+460 timing metavuln:cache:get:security-advisory:webpack-subresource-integrity:o/BDBU+fKtJfnkdC2IrESbyGnIKpddaGg+tu7lyfz8+N3OdLsSCEwXk2JlPTRG9ZCN2G140iZhnRalAxRdVKNg== Completed in 40ms
+461 timing metavuln:cache:get:security-advisory:babel-loader:OyYl8LTgtq3TxkD97mSxY8qGJgwaXqMfyRyvabAqRvmdr42fXMdTrGnjrsUbWO+Mf5XD4k37cQLTwqScV7mfyA== Completed in 45ms
+462 timing metavuln:cache:get:security-advisory:terser-webpack-plugin:Uqotlq7e4p8a17Gch+uSLMmyilwazp3SdS5LgtQM1QyqzBW7FWPwyk3i/l7U7L2H764aPM6RPHDhd/ECqCZEZA== Completed in 41ms
+463 timing metavuln:cache:get:security-advisory:webpack-dev-server:qMSfABMli03CV8t6iyFX/sjlQYHV5IyTPIbCqReKSOSz0BFweS1mQrEm/NSYSp6O9/PIrnUjtc6/s7mh+gSmLQ== Completed in 40ms
+464 timing metavuln:load:security-advisory:webpack-dev-server:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 0ms
+465 timing metavuln:calculate:security-advisory:webpack-dev-server:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 41ms
+466 timing metavuln:cache:put:security-advisory:@angular-devkit/build-angular:X3HcCCr4yFYEvHcJ8nf2RdT5SKk9//l47PH9SdN0oCM4z8EmL/6Y1oNe0S7B48btnFr0wGF5iE6b3hKPXFDuaw== Completed in 24ms
+467 timing metavuln:calculate:security-advisory:@angular-devkit/build-angular:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 69ms
+468 http fetch GET 200 https://registry.npmjs.org/terser-webpack-plugin 286ms (cache revalidated)
+469 timing metavuln:packument:terser-webpack-plugin Completed in 289ms
+470 timing metavuln:load:security-advisory:terser-webpack-plugin:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 0ms
+471 timing metavuln:calculate:security-advisory:terser-webpack-plugin:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 289ms
+472 http fetch GET 200 https://registry.npmjs.org/copy-webpack-plugin 294ms (cache revalidated)
+473 timing metavuln:packument:copy-webpack-plugin Completed in 296ms
+474 timing metavuln:load:security-advisory:copy-webpack-plugin:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 0ms
+475 timing metavuln:calculate:security-advisory:copy-webpack-plugin:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 296ms
+476 http fetch GET 200 https://registry.npmjs.org/webpack-subresource-integrity 294ms (cache revalidated)
+477 timing metavuln:packument:webpack-subresource-integrity Completed in 296ms
+478 timing metavuln:load:security-advisory:webpack-subresource-integrity:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 0ms
+479 timing metavuln:calculate:security-advisory:webpack-subresource-integrity:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 296ms
+480 http fetch GET 200 https://registry.npmjs.org/mini-css-extract-plugin 301ms (cache revalidated)
+481 timing metavuln:packument:mini-css-extract-plugin Completed in 303ms
+482 timing metavuln:load:security-advisory:mini-css-extract-plugin:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 1ms
+483 timing metavuln:calculate:security-advisory:mini-css-extract-plugin:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 304ms
+484 http fetch GET 200 https://registry.npmjs.org/postcss-loader 307ms (cache revalidated)
+485 timing metavuln:packument:postcss-loader Completed in 308ms
+486 timing metavuln:load:security-advisory:postcss-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 0ms
+487 timing metavuln:calculate:security-advisory:postcss-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 309ms
+488 http fetch GET 200 https://registry.npmjs.org/source-map-loader 384ms (cache revalidated)
+489 timing metavuln:packument:source-map-loader Completed in 384ms
+490 timing metavuln:load:security-advisory:source-map-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 0ms
+491 timing metavuln:calculate:security-advisory:source-map-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 384ms
+492 http fetch GET 200 https://registry.npmjs.org/less-loader 388ms (cache revalidated)
+493 timing metavuln:packument:less-loader Completed in 389ms
+494 timing metavuln:load:security-advisory:less-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 0ms
+495 timing metavuln:calculate:security-advisory:less-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 389ms
+496 http fetch GET 200 https://registry.npmjs.org/css-loader 390ms (cache revalidated)
+497 timing metavuln:packument:css-loader Completed in 392ms
+498 timing metavuln:load:security-advisory:css-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 1ms
+499 timing metavuln:calculate:security-advisory:css-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 393ms
+500 http fetch GET 200 https://registry.npmjs.org/babel-loader 483ms (cache revalidated)
+501 timing metavuln:packument:babel-loader Completed in 485ms
+502 timing metavuln:load:security-advisory:babel-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 0ms
+503 timing metavuln:calculate:security-advisory:babel-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 485ms
+504 http fetch GET 200 https://registry.npmjs.org/sass-loader 486ms (cache updated)
+505 timing metavuln:packument:sass-loader Completed in 489ms
+506 timing metavuln:load:security-advisory:sass-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 1ms
+507 http fetch GET 200 https://registry.npmjs.org/webpack-dev-middleware 490ms (cache revalidated)
+508 timing metavuln:packument:webpack-dev-middleware Completed in 492ms
+509 timing metavuln:load:security-advisory:webpack-dev-middleware:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 0ms
+510 timing metavuln:calculate:security-advisory:webpack-dev-middleware:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 492ms
+511 timing metavuln:cache:put:security-advisory:sass-loader:WE/OIHIdT2S8m85eEH06Rucz5pDn2BeE57RZu81J++ErEaoQetNe6GGsB9YXefum9UMiyIpElwyBowuKT8OrhA== Completed in 9ms
+512 timing metavuln:calculate:security-advisory:sass-loader:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 499ms
+513 http fetch GET 200 https://registry.npmjs.org/@angular-devkit%2fbuild-webpack 1903ms (cache updated)
+514 timing metavuln:packument:@angular-devkit/build-webpack Completed in 1909ms
+515 timing metavuln:load:security-advisory:@angular-devkit/build-webpack:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 7ms
+516 timing metavuln:cache:put:security-advisory:@angular-devkit/build-webpack:HENNI+5CER+ywP8hHbrSeN2laVIEi5bXqFGVK+8CFDx0MJO06o+QM/zgtbOUSRKHU2y2pl1jt0Q3JCntSQ1k2g== Completed in 7ms
+517 timing metavuln:calculate:security-advisory:@angular-devkit/build-webpack:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 1925ms
+518 http fetch GET 200 https://registry.npmjs.org/@ngtools%2fwebpack 2596ms (cache updated)
+519 timing metavuln:packument:@ngtools/webpack Completed in 2601ms
+520 timing metavuln:load:security-advisory:@ngtools/webpack:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 6ms
+521 timing metavuln:cache:put:security-advisory:@ngtools/webpack:09JbyjsRReW392usE/ACbNETYJnlIQxfv7tJ1l8wLs8LOPnjtSdM3rN73YWGWZqYeDTivJHYQy3Q2Q4+Gjv1EQ== Completed in 11ms
+522 timing metavuln:calculate:security-advisory:@ngtools/webpack:7Pl1j4sHKhCQAEccTmt3XZIEEazRzvyC0TOx07N0G7o5OIhhZ0j0Ji3KSCbTwfmCR/2OHJ3Mx5ZmedDQEQeBbg== Completed in 2619ms
+523 timing metavuln:cache:get:security-advisory:@angular-devkit/build-angular:CRTannJTRFC0pMbRKJQW7qGN08i5yQvk9Su1cW9nfYrR6vCRVMOyW7KcCiRAipZcHxD/cdXRaRbU5RRTEJsnxw== Completed in 2ms
+524 timing metavuln:load:security-advisory:@angular-devkit/build-angular:S4msAa42CSbP9G3yL/dwvZZ5cPcCL+QRxuEMItM2gN7hKlpH81WqAk7hl/RHHoEX/iKthZKYMNZMh67r9HW4dQ== Completed in 13ms
+525 timing metavuln:cache:get:security-advisory:@angular-devkit/build-webpack:F4dXVANmT1XHMM6ULqGhRL42Y5udmQWDV4NIGNNnAbMqQXkiMgrUd39968LRmP4VFwOpQF8tfXT2rLJlImPLdQ== Completed in 16ms
+526 timing metavuln:load:security-advisory:@angular-devkit/build-webpack:S4msAa42CSbP9G3yL/dwvZZ5cPcCL+QRxuEMItM2gN7hKlpH81WqAk7hl/RHHoEX/iKthZKYMNZMh67r9HW4dQ== Completed in 13ms
+527 timing metavuln:cache:put:security-advisory:@angular-devkit/build-webpack:F4dXVANmT1XHMM6ULqGhRL42Y5udmQWDV4NIGNNnAbMqQXkiMgrUd39968LRmP4VFwOpQF8tfXT2rLJlImPLdQ== Completed in 6ms
+528 timing metavuln:calculate:security-advisory:@angular-devkit/build-webpack:S4msAa42CSbP9G3yL/dwvZZ5cPcCL+QRxuEMItM2gN7hKlpH81WqAk7hl/RHHoEX/iKthZKYMNZMh67r9HW4dQ== Completed in 35ms
+529 timing metavuln:cache:put:security-advisory:@angular-devkit/build-angular:CRTannJTRFC0pMbRKJQW7qGN08i5yQvk9Su1cW9nfYrR6vCRVMOyW7KcCiRAipZcHxD/cdXRaRbU5RRTEJsnxw== Completed in 20ms
+530 timing metavuln:calculate:security-advisory:@angular-devkit/build-angular:S4msAa42CSbP9G3yL/dwvZZ5cPcCL+QRxuEMItM2gN7hKlpH81WqAk7hl/RHHoEX/iKthZKYMNZMh67r9HW4dQ== Completed in 35ms
+531 timing metavuln:cache:get:security-advisory:inquirer:Yf2GTqv3ZMGG9kc3XnwtFcs5Gf93V8gHXrcoeHWmbwmvujdnDllt7qmQP1e8v7XMTXmCXk22wYRcquEuBJ8stA== Completed in 2ms
+532 http fetch GET 200 https://registry.npmjs.org/inquirer 320ms (cache revalidated)
+533 timing metavuln:packument:inquirer Completed in 322ms
+534 timing metavuln:load:security-advisory:inquirer:3dLd0SLGtcC3zvEAPCKek23a8teY73ESkLf96nh6CqjtUypXJd6eyogR6kXHSQm3V3E5T42WVW/8vvivpruUhA== Completed in 0ms
+535 timing metavuln:calculate:security-advisory:inquirer:3dLd0SLGtcC3zvEAPCKek23a8teY73ESkLf96nh6CqjtUypXJd6eyogR6kXHSQm3V3E5T42WVW/8vvivpruUhA== Completed in 322ms
+536 timing metavuln:cache:get:security-advisory:@angular-devkit/build-angular:NwkTSZBwglowe1QGjpAt34wVPaEsKkrRPctprhhP+n7W4mS8JO0wCbpr+vC7z7M954PWT4U7bTLpMpREQz2MNA== Completed in 3ms
+537 timing metavuln:load:security-advisory:@angular-devkit/build-angular:F4dXVANmT1XHMM6ULqGhRL42Y5udmQWDV4NIGNNnAbMqQXkiMgrUd39968LRmP4VFwOpQF8tfXT2rLJlImPLdQ== Completed in 365ms
+538 timing metavuln:cache:put:security-advisory:@angular-devkit/build-angular:NwkTSZBwglowe1QGjpAt34wVPaEsKkrRPctprhhP+n7W4mS8JO0wCbpr+vC7z7M954PWT4U7bTLpMpREQz2MNA== Completed in 6ms
+539 timing metavuln:calculate:security-advisory:@angular-devkit/build-angular:F4dXVANmT1XHMM6ULqGhRL42Y5udmQWDV4NIGNNnAbMqQXkiMgrUd39968LRmP4VFwOpQF8tfXT2rLJlImPLdQ== Completed in 374ms
+540 timing metavuln:cache:get:security-advisory:@angular-devkit/build-angular:yRoC+y4GvqW9AJYjMgPtEavva76Ud2sOIXgQmcxMoBlLjfsBzUXAdC/UD8+C+Tu3nxlcL7USer/Jt7mNVOJXPQ== Completed in 2ms
+541 timing metavuln:load:security-advisory:@angular-devkit/build-angular:Yf2GTqv3ZMGG9kc3XnwtFcs5Gf93V8gHXrcoeHWmbwmvujdnDllt7qmQP1e8v7XMTXmCXk22wYRcquEuBJ8stA== Completed in 8ms
+542 timing metavuln:cache:get:security-advisory:@angular/cli:B7YUXxDwMCfnIsySAeOCL3v80RmFbtOTFSJOoGvY5nmi2jwIaD9Fb/swXI/IgHDeufLj02KE9JMyLBA7GO1BCw== Completed in 12ms
+543 timing metavuln:cache:put:security-advisory:@angular-devkit/build-angular:yRoC+y4GvqW9AJYjMgPtEavva76Ud2sOIXgQmcxMoBlLjfsBzUXAdC/UD8+C+Tu3nxlcL7USer/Jt7mNVOJXPQ== Completed in 7ms
+544 timing metavuln:calculate:security-advisory:@angular-devkit/build-angular:Yf2GTqv3ZMGG9kc3XnwtFcs5Gf93V8gHXrcoeHWmbwmvujdnDllt7qmQP1e8v7XMTXmCXk22wYRcquEuBJ8stA== Completed in 18ms
+545 http fetch GET 200 https://registry.npmjs.org/@angular%2fcli 1345ms (cache updated)
+546 timing metavuln:packument:@angular/cli Completed in 1354ms
+547 timing metavuln:load:security-advisory:@angular/cli:Yf2GTqv3ZMGG9kc3XnwtFcs5Gf93V8gHXrcoeHWmbwmvujdnDllt7qmQP1e8v7XMTXmCXk22wYRcquEuBJ8stA== Completed in 15ms
+548 timing metavuln:cache:put:security-advisory:@angular/cli:B7YUXxDwMCfnIsySAeOCL3v80RmFbtOTFSJOoGvY5nmi2jwIaD9Fb/swXI/IgHDeufLj02KE9JMyLBA7GO1BCw== Completed in 47ms
+549 timing metavuln:calculate:security-advisory:@angular/cli:Yf2GTqv3ZMGG9kc3XnwtFcs5Gf93V8gHXrcoeHWmbwmvujdnDllt7qmQP1e8v7XMTXmCXk22wYRcquEuBJ8stA== Completed in 1416ms
+550 timing auditReport:init Completed in 11799ms
+551 timing reify:audit Completed in 12113ms
+552 timing reify Completed in 21683ms
+553 silly ADD node_modules/thenify
+554 silly ADD node_modules/thenify-all
+555 silly ADD node_modules/any-promise
+556 silly ADD node_modules/ts-interface-checker
+557 silly ADD node_modules/pirates
+558 silly ADD node_modules/mz
+559 silly ADD node_modules/camelcase-css
+560 silly ADD node_modules/read-cache
+561 silly ADD node_modules/read-cache/node_modules/pify
+562 silly ADD node_modules/sucrase
+563 silly ADD node_modules/sucrase/node_modules/minipass
+564 silly ADD node_modules/sucrase/node_modules/minimatch
+565 silly ADD node_modules/sucrase/node_modules/glob
+566 silly ADD node_modules/sucrase/node_modules/commander
+567 silly ADD node_modules/sucrase/node_modules/@jridgewell/gen-mapping
+568 silly ADD node_modules/postcss-nested
+569 silly ADD node_modules/postcss-nested/node_modules/postcss-selector-parser
+570 silly ADD node_modules/postcss-js
+571 silly ADD node_modules/postcss-import
+572 silly ADD node_modules/object-hash
+573 silly ADD node_modules/lilconfig
+574 silly ADD node_modules/jiti
+575 silly ADD node_modules/dlv
+576 silly ADD node_modules/didyoumean
+577 silly ADD node_modules/arg
+578 silly ADD node_modules/@alloc/quick-lru
+579 silly ADD node_modules/tailwindcss
+580 silly ADD node_modules/tailwindcss/node_modules/resolve
+581 silly ADD node_modules/tailwindcss/node_modules/postcss-selector-parser
+582 silly ADD node_modules/tailwindcss/node_modules/yaml
+583 silly ADD node_modules/tailwindcss/node_modules/postcss-load-config
+584 silly ADD node_modules/tailwindcss/node_modules/glob-parent
+585 silly ADD node_modules/tailwindcss/node_modules/chokidar
+586 silly ADD node_modules/tailwindcss/node_modules/chokidar/node_modules/glob-parent
+587 silly ADD
+588 silly ADD
+589 silly ADD
+590 silly ADD
+591 silly ADD
+592 silly ADD
+593 silly ADD
+594 silly ADD
+595 silly ADD
+596 silly ADD
+597 silly ADD
+598 silly ADD
+599 silly ADD
+600 silly ADD
+601 silly ADD
+602 silly ADD
+603 silly ADD
+604 silly ADD
+605 silly ADD
+606 silly ADD
+607 silly ADD
+608 silly ADD
+609 silly ADD
+610 silly ADD
+611 silly ADD
+612 silly ADD node_modules/@angular-devkit/build-angular/node_modules/postcss
+613 silly ADD node_modules/@angular-devkit/build-angular/node_modules/autoprefixer
+614 silly CHANGE node_modules/postcss
+615 silly CHANGE node_modules/autoprefixer
+616 silly ADD node_modules/autoprefixer/node_modules/browserslist
+617 silly REMOVE node_modules/__ngcc_entry_points__.json
+618 timing command:install Completed in 21737ms
+619 verbose exit 0
+620 timing npm Completed in 22434ms
+621 info ok

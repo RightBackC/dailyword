@@ -1,0 +1,28 @@
+<nav *ngIf="shouldShowNav()" 
+    class="fixed bottom-0 left-0 right-0 bg-white border-gray-200 text-gray-600">
+  <div class="max-w-3xl mx-auto flex justify-around py-2 shadow-md">
+    <a routerLink="/study" routerLinkActive="text-blue-500" class="flex flex-col items-center text-xs">
+      <img [src]="isActive('/study') ? 'assets/icons/study-active.svg' : 'assets/icons/study.svg'"
+           alt="背单词" class="w-5 h-5 mb-1">
+      <span>背单词</span>
+    </a>
+
+    <a routerLink="/wordbook" routerLinkActive="text-blue-500" class="flex flex-col items-center text-xs">
+      <img [src]="isActive('/wordbook') ? 'assets/icons/wordbook-active.svg' : 'assets/icons/wordbook.svg'"
+           alt="单词本" class="w-5 h-5 mb-1">
+      <span>单词本</span>
+    </a>
+
+    <a routerLink="/clock-in" routerLinkActive="text-blue-500" class="flex flex-col items-center text-xs">
+      <img [src]="isActive('/clock-in') ? 'assets/icons/clock-active.svg' : 'assets/icons/clock.svg'"
+           alt="打卡" class="w-5 h-5 mb-1">
+      <span>打卡</span>
+    </a>
+
+    <a routerLink="/home" routerLinkActive="text-blue-500" class="flex flex-col items-center text-xs">
+      <img [src]="isActive('/home') ? 'assets/icons/home-active.svg' : 'assets/icons/home.svg'"
+           alt="我" class="w-5 h-5 mb-1">
+      <span>我</span>
+    </a>
+  </div>
+</nav>
